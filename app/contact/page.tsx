@@ -22,7 +22,7 @@ function page() {
         </div>
         <div className='w-full h-[75vh] md:h-[70vh] flex md:w-[60vw] justify-center items-start  '>
           <div className=' w-full h-[60vh] md:w-[60%] md:h-[90%] flex justify-center items-center flex-col'>
-            <img src="contact_typo.png" alt="" className=' w-[auto] h-[40%] md:h-[60%] '/>
+            <a href="https://www.instagram.com/alicxous/"> <img src="contact_typo.png" alt="" className=' w-[auto] h-[40%] md:h-[60%] '/></a>
             {/* <div className='w-full h-full '>
               <div className='w-full h-[25%]  flex items-center justify-start '>
                 <div className='w-[75%] flex items-center justify-start'>
