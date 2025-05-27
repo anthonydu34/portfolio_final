@@ -29,8 +29,8 @@ export default function StarsAnimation() {
       speed: number
 
       constructor() {
-        this.x = Math.random() * canvas.width
-        this.y = Math.random() * canvas.height
+        this.x = Math.random() * canvas!.width
+        this.y = Math.random() * canvas!.height
         this.size = Math.random() * 1.5 + 0.5
         this.speed = Math.random() * 0.5 + 0.1
       }
@@ -40,8 +40,8 @@ export default function StarsAnimation() {
 
         // Reset star position when it reaches the top
         if (this.y < 0) {
-          this.y = canvas.height
-          this.x = Math.random() * canvas.width
+          this.y = canvas!.height
+          this.x = Math.random() * canvas!.width
         }
       }
 

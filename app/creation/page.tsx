@@ -1,7 +1,7 @@
 'use client'
 import React, { useEffect, useState } from 'react'
 
-function page() {
+function Page() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -94,7 +94,7 @@ function page() {
                           <h1 className='text-base  font-bold text-white'>X</h1>
                         </div>
                         <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
-                          <h1 className='text-xs font-[Arial] text-black  sm:text-xl '>Creation d'un produit pour une skincare.</h1>
+                          <h1 className='text-xs font-[Arial] text-black  sm:text-xl '>Creation d&apos;un produit pour une skincare.</h1>
                         </div>
                   </div>
             </div>
@@ -408,4 +408,4 @@ function page() {
   )
 }
 
-export default page
+export default Page

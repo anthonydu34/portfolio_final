@@ -1,7 +1,7 @@
 'use client'
 import React, { useEffect, useState } from 'react'
 
-function page() {
+function Page() {
 
     const [isMobile, setIsMobile] = useState(false);
 
@@ -45,8 +45,8 @@ function page() {
                                     <p className='text-xs  hidden text-[#c08981] font-[arial] sm:text-[14px] lg:block lg:text-[7px]  xl:text-[9px] 2xl:text-xs'>
                                         COMMENT FAIRE DE DISNEYLAND PARIS 
                                         UNE DESTINATION ANCRÉE 
-                                        DANS LA CULTURE ET L’IMAGINAIRE FRANÇAIS ? 
-                                        Walt Disney s'est largement inspiré de la France 
+                                        DANS LA CULTURE ET L&apos;IMAGINAIRE FRANÇAIS ? 
+                                        Walt Disney s&apos;est largement inspiré de la France 
                                         pour écrire ses histoires et créer son univers.
                                         Une campagne, ou on présente Disneyland Paris 
                                         comme la plus française des attractions.
@@ -147,17 +147,17 @@ function page() {
                                 </div>
                                 <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start sm:pt-5 sm:pl-4'>
                                     <p className='text-[10px] pl-1 text-black font-[arial] sm:text-[2xl] xl:hidden'>
-                                        Le brief de l'agence (BETC)
+                                        Le brief de l&apos;agence (BETC)
                                         consistait à concevoir une
                                         typographie originale
                                     </p>
                                     <p className='text-[10px] pl-1 text-black font-[arial]  hidden xl:block'>
-                                        Le brief de l'agence (BETC)
+                                        Le brief de l&apos;agence (BETC)
                                         consistait à concevoir une
                                         typographie originale, évoquant 
-                                        à la fois les griffures d'un ours et
-                                        l'empreinte de sa patte, afin
-                                        d'affirmer son identité de manière
+                                        à la fois les griffures d&apos;un ours et
+                                        l&apos;empreinte de sa patte, afin
+                                        d&apos;affirmer son identité de manière
                                         distinctive à la fin du film.
                                     </p>
                                     
@@ -259,4 +259,4 @@ function page() {
   )
 }
 
-export default page
+export default Page

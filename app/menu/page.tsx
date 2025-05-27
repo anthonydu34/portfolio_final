@@ -1,9 +1,9 @@
 "use client"
 
-import React, { use, useEffect, useState } from 'react'
+import React, {  useEffect, useState } from 'react'
 import { useRouter } from "next/navigation";
 
-function page() {
+function Page() {
   const router = useRouter();
   const [isMobile, setIsMobile] = useState(false);
 
@@ -82,12 +82,12 @@ function page() {
             <span className="text-[#006600] text-xs mt-2">CONTACT</span>
           </a>
 
-          <a href="/" className="flex flex-col items-center p-2">
+          <div onClick={() => router.push("/")} className="flex flex-col items-center p-2">
             <div className="w-16 h-16 flex items-center justify-center">
               <img src="/awgeForum.gif" alt="Forum" width={50} height={50} />
             </div>
             <span className="text-[#FF6600] text-xs mt-2">PLUS</span>
-          </a>
+          </div>
 
         </div>
 
@@ -217,4 +217,4 @@ function page() {
   )
 }
 
-export default page
+export default Page

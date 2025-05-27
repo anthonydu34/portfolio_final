@@ -3,7 +3,7 @@
 import StarsAnimation from '@/componants/stars_animation'
 import React, { useEffect, useState } from 'react'
 
-function page() {
+function Page() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
@@ -45,4 +45,4 @@ function page() {
   )
 }
 
-export default page
+export default Page

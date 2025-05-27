@@ -3,7 +3,7 @@
 import React, { useState } from 'react'
 import { useRouter } from "next/navigation";
 
-function home() {
+function Home() {
   const router = useRouter();
   const [isAnimating, setIsAnimating] = useState(false);
 
@@ -65,4 +65,4 @@ function home() {
   )
 }
 
-export default home
+export default Home

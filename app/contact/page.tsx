@@ -1,6 +1,6 @@
 import React from 'react'
 import StarsAnimation from '@/componants/stars_animation'
-import { Mail, Phone, MapPin, Instagram, Linkedin, Twitter } from "lucide-react"
+
 
 function page() {
   return (
