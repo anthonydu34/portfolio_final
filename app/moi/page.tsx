@@ -1,0 +1,48 @@
+'use client'
+
+import StarsAnimation from '@/componants/stars_animation'
+import React, { useEffect, useState } from 'react'
+
+function page() {
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth <= 768 || /Mobi|Android/i.test(navigator.userAgent));
+    };
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
+
+  return (
+    <div className='w-screen h-screen '>
+        <div
+            className="fixed inset-0 z-50  w-full  opacity-0 md:opacity-100 h-[screen]  pointer-events-none "
+            style={{
+            backgroundImage: "url('/tv-frame.png')",
+            backgroundSize: "100% 100%",
+            backgroundRepeat: "no-repeat",
+            backgroundPosition: "center",
+            }}
+            />
+    <div className='relative w-full h-[200vh] overflow-hidden animation-jedeviensfou'>
+      <StarsAnimation />
+      <div className='w-full h-screen flex justify-center items-center flex-col'>
+        <div className='w-[80vw] md:w-[100vw] h-[70vh] flex justify-center items-center md:items-center overflow-hidden'>
+          <img
+            src={isMobile ? "/txt_moi.png" : "/txt_moi_pc.png"}
+            alt=""
+            className='w-auto h-[30vh] md:w-[70vw] md:h-auto'
+          />
+        </div>
+      </div>
+      <div className='w-full h-screen flex justify-center items-center flex-col'>
+        <img src="/CV.png" alt="" />
+      </div>
+    </div>
+    </div>
+  )
+}
+
+export default page

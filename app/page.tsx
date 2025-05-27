@@ -1,0 +1,68 @@
+'use client'
+
+import React, { useState } from 'react'
+import { useRouter } from "next/navigation";
+
+function home() {
+  const router = useRouter();
+  const [isAnimating, setIsAnimating] = useState(false);
+
+  const handleBouleClick = () => {
+    if (isAnimating) return;
+    setIsAnimating(true);
+    setTimeout(() => {
+      router.push("/menu");
+    }, 1200); // Durée de l'animation en ms
+  };
+
+  return (
+    <div className="relative w-full h-screen overflow-hidden bg-black pointer-events-none animation-jedeviensfou">
+            <div
+    className="absolute inset-0 z-50  w-full min-h-screen  h-full  pointer-events-none "
+    style={{
+        backgroundImage: "url('/tv-frame.png')",
+        backgroundSize: "100% 100%",
+        backgroundRepeat: "no-repeat",
+        backgroundPosition: "center",
+        
+    }}
+/>  
+<div className="absolute inset-0 z-20 bg-white/5 w-full min-h-screen oldtv-brightness h-full pointer-events-none"></div>
+
+<div className='relative h-full w-full  flex items-center justify-center flex-col  '>
+        <div className='w-full h-[30%] flex justify-center items-end'>
+            <div className='md:w-full md:h-[70%] w-full h-[50%] flex justify-center  z-10'>
+                <img src="/logo.png" alt="" />
+            </div>
+        </div>
+    <div className=' w-full h-[40%] flex justify-center items-center flex-col pointer-events-none'>
+
+        <div
+            className="w-full h-full flex justify-center items-center flex-col pointer-events-auto"
+            onClick={handleBouleClick}
+            style={{ cursor: isAnimating ? "default" : "pointer" }}
+          >
+            <div className={`md:w-[12%] md:h-[65%] w-32 h-32 bg-white rounded-full z-10 ${isAnimating ? "animate-boule" : ""}`}></div>
+          </div>
+          <div className='w-full h-8 flex justify-center gap-0 items-start '>
+            <div className='w-72 h-8 flex justify-center items-center'>
+                  <img src="/fleche.png" alt="" className='w-6 h-6 pr-3' />
+
+                    <img src="/start.png" alt="" className='w-28 h-5' />
+                    
+                    </div>
+          </div>
+        </div>
+        <br />
+        <div className='w-60 h-8 flex justify-center items-center' style={{
+          backgroundImage: "url('/2025.png')",
+          backgroundSize: "50% 80%",
+          backgroundRepeat: "no-repeat",
+          backgroundPosition: "center",
+        }}></div>
+      </div>
+    </div>
+  )
+}
+
+export default home
