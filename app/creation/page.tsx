@@ -235,7 +235,7 @@ function Page() {
           </div>
 
           {/* card */}
-          <div className='absolute w-[40vw] h-[9vh] flex mb-72 bg-white z-50 left-10 flex-col sm:w-[20vw] sm:h-[10vh]  sm:left-2/8 sm:-translate-y-[5vh] xl:-translate-y-[10vh] '> 
+          <div className='absolute w-[40vw] h-[9vh] flex mb-72 bg-white z-50 left-10 flex-col sm:w-[20vw] sm:h-[10vh]  sm:left-2/8 sm:-translate-y-[5vh] xl:-translate-y-[10vh] 2xl:-translate-y-[15vh] '> 
                       <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between '>
                         <h1 className='text-base pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>COVER </h1>
                         <h1 className='text-xs pt-1 font-[Impact] sm:pt-0 sm:text-base text-white'>X</h1>
@@ -255,7 +255,7 @@ function Page() {
             <div className='w-[100%] h-[100%] flex justify-center items-center flex-col'>
               <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422872/section2_1_p3mmlw.png" alt="" className='w-[60%] h-auto sm:w-[60%]'  />
                   {/* card */}
-                    <div className='absolute w-[40vw] h-[9vh] flex mb-25 sm:mb-72 bg-white z-50 left-10 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh] sm:translate-x-[2vw] sm:-translate-y-[6vh] xl:translate-x-[2vw] -translate-y-[10vh] xl:w-[15vw] 2xl:-translate-y-[15vh] '>
+                    <div className='absolute w-[40vw] h-[9vh] flex mb-25 sm:mb-72 bg-white z-50 left-10 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh] sm:translate-x-[2vw] sm:-translate-y-[6vh] xl:translate-x-[2vw] -translate-y-[10vh] xl:w-[15vw] 2xl:-translate-y-[20vh] 2xl:h-[15vh]'>
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-7  flex bg-[#f764df]  justify-between '>
                               <h1 className='text-base pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>COVER </h1>
                               <h1 className='text-xs pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>X</h1>
@@ -278,12 +278,12 @@ function Page() {
                 <img src="section3_2.png" alt="" className=' h-56 rotate-30 sm:h-66 xl:h-110 2xl:h-160' />
               </div>
                   {/* card */}
-                    <div className='absolute w-[40vw] h-[9vh] flex mb-20 sm:mb-72 bg-white z-50 left-55 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh]  sm:translate-x-[50vw] sm:-translate-y-[6vh] xl:translate-x-[65vw] -translate-y-[10vh] xl:w-[15vw] 2xl:translate-x-[70vw] 2xl:-translate-y-[15vh]'> 
+                    <div className='absolute w-[40vw] h-[9vh] flex mb-20 sm:mb-72 bg-white z-50 left-55 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh]  sm:translate-x-[50vw] sm:-translate-y-[6vh] xl:translate-x-[65vw] -translate-y-[10vh] xl:w-[15vw] 2xl:translate-x-[70vw] 2xl:-translate-y-[20vh] 2xl:h-[15vh]'> 
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between '>
                               <h1 className='text-base pt-1  font-[Impact] sm:text-xl sm:pt-0 text-white'>COVER </h1>
                               <h1 className='text-xs pt-1 font-[Impact] sm:text-xl sm:pt-0 text-white'>X</h1>
                             </div>
-                            <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4 sm:flex-col '>
+                            <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start 2xl:justify-center sm:pl-4 sm:flex-col '>
                               <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base'>COVER </h1>
                               <h1 className='text-xs  font-[Impact] underline text-black  sm:text-xl 2xl:text-base '>CARLA GENUS - snt lrnt </h1>
                             </div>
