@@ -31,14 +31,14 @@ function Page() {
       <div className='w-full h-screen flex justify-center items-center flex-col'>
         <div className='w-[80vw] md:w-[100vw] h-[70vh] flex justify-center items-center md:items-center overflow-hidden'>
           <img
-            src={isMobile ? "/txt_moi.png" : "/txt_moi_pc.png"}
+            src={isMobile ? "https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422876/txt_moi_sbuwad.png" : "https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422876/txt_moi_pc_gqep9g.png"}
             alt=""
             className='w-auto h-[30vh] md:w-[70vw] md:h-auto'
           />
         </div>
       </div>
       <div className='w-full h-screen flex justify-center items-center flex-col'>
-        <img src="/CV.png" alt="" />
+        <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422834/CV_xkxwbi.png" alt="" />
       </div>
     </div>
     </div>

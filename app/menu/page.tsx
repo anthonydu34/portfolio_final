@@ -128,18 +128,18 @@ function Page() {
   <div className="relative z-0 flex items-center justify-center w-screen h-screen animation-jedeviensfou">
        
      <video
-    className="absolute  z-0  w-[100%] h-[100%] object-cover"
-    src="/fond_menu.mp4"
-    autoPlay
-    loop
-    muted
-    playsInline
-    
-  />  
+  className="absolute z-0 w-full h-full object-cover"
+  src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/fond_menu_gst9eb.mp4"
+  autoPlay
+  loop
+  muted
+  playsInline
+/>
+
 
     <div className='relative h-full w-full z-50 flex items-center justify-center '>
         <div className='w-full h-full flex justify-center items-center'  style={{
-        backgroundImage: "url('/menu-background.jpeg')",
+        backgroundImage: "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422854/menu-background_uls6ms.jpg')",
         backgroundSize: "60% 60%",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",
@@ -149,21 +149,21 @@ function Page() {
               <div className='w-full h-full flex justify-start items-end'>
               <div className="flex justify-start hover:scale-110 items-center cursor-pointer md:items-end md:w-72  md:h-72" onClick={() => router.push("/creation")}>  
                 <div className='w-full h-full flex justify-end items-center flex-col '>
-                  <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200 " src="/clef2.gif" alt="Création GIF" />
-                  <img className="w-20 h-20 md:w-36 md:h-28" src="creation2.png" alt="" />
+                  <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200 " src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422810/clef2_tb6cou.gif" alt="Création GIF" />
+                  <img className="w-20 h-20 md:w-36 md:h-28" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422816/creation2_khuvad.png" alt="" />
                 </div>
               </div>
             </div>
             <div className='w-full h-full flex justify-start items-end'>
               <div className="flex  left-0 justify-center hover:scale-110 items-center cursor-pointer md:justify-center md:items-end md:w-72  md:h-72" onClick={() => router.push("/pub")}> 
                 <div className='w-full h-full flex justify-end items-center flex-col '>
-                  <img className="w-20 md:w-10 md:h-10 mb-1 scale-200 rotate-[180deg]" src="/pub_gif41.gif" alt="Pub GIF" />
-                  <img className="w-20 h-20 md:w-36 md:h-28 " src="PUB2.png" alt="" />
+                  <img className="w-20 md:w-10 md:h-10 mb-1 scale-200 rotate-[180deg]" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422870/pub_gif41_xkj7z2.gif" alt="Pub GIF" />
+                  <img className="w-20 h-20 md:w-36 md:h-28 " src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422861/PUB2_y3rft0.png" alt="" />
                 </div>
               </div>
             </div>
           <div className='  absolute  opacity-0 lg:opacity-100 2xl:w-[30rem] 2xl:h-[30rem] xl:w-[25rem] xl:h-[25rem] lg:w-[20rem] lg:h-[20rem] top-0  xl:right-[10vw] lg:right-[10vw] 2xl:right-[15vw] flex justify-center items-center' style={{
-        backgroundImage: "url('/badge.png')",
+        backgroundImage: "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422809/badge_wy43yr.png')",
         backgroundSize: "100% 100%",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",
@@ -172,38 +172,38 @@ function Page() {
                 <div className='flex items-center justify-center flex-col h-full w-[98%]'>
                     <div className='w-[100%] h-[52%]'></div>
                     <div className='w-[100%] h-[48%] ' >  <video
-    className=" z-50 rounded-br-2xl rounded-bl-2xl w-[100%] h-[100%] object-cover"
-    src="/fond_badge_626.mp4"
-    autoPlay
-    loop
-    muted
-    playsInline
-    
-  />  </div>
+  className="z-50 rounded-br-2xl rounded-bl-2xl w-[100%] h-[100%] object-cover"
+  src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/fond_badge_626_nnhgmr.mp4"
+  autoPlay
+  loop
+  muted
+  playsInline
+/>
+  </div>
                 </div> 
             </div>
           <div className='absolute md:relative'></div>
         <div className='w-full h-full flex justify-start items-end'>
           <div className="flex  justify-center hover:scale-110 items-center cursor-pointer md:justify-start md:items-end md:w-72  md:h-72" onClick={() => router.push("/moi")}>  
               <div className='w-full h-full flex justify-end items-center flex-col '>
-                <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200" src="/awgeForum.gif" alt="Moi GIF" />
-                <img className="w-20 h-20 md:w-36 md:h-28 " src="MOI2.png" alt="" />
+                <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422815/awgeForum_jzk9zu.gif" alt="Moi GIF" />
+                <img className="w-20 h-20 md:w-36 md:h-28 " src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422854/MOI2_iwtmxm.png" alt="" />
               </div>
           </div>
         </div>
           <div className='w-full h-full flex justify-start items-end'>
           <div className="flex  justify-center hover:scale-110 items-center cursor-pointer md:justify-start md:items-end md:w-72  md:h-72 md:flex-col" onClick={() => router.push("/contact")}> 
             <div className='w-full h-full flex justify-end items-center flex-col '>
-            <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200" src="/contact_logo.gif" alt="Contact GIF" />
-            <img className="w-full h-full md:w-36 md:h-28" src="CONTACT2.png" alt="Contact" />
+            <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422811/contact_logo_lkfqpl.gif" alt="Contact GIF" />
+            <img className="w-full h-full md:w-36 md:h-28" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422810/CONTACT2_lfehec.png" alt="Contact" />
             </div>
           </div>
         </div>
           <div className='w-full h-full flex justify-start items-end'>
           <div className="flex justify-center md:justify-start  hover:scale-110 items-center cursor-pointer md:items-end md:w-72  md:h-72 " onClick={() => router.push("/")}> 
               <div className='w-full h-full flex justify-end items-center flex-col '>
-            <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200" src="/block_menu.gif" alt="Plus GIF" />
-            <img className="w-full h-full md:w-36 md:h-28 hover:scale-110 " src="PLUS2.png" alt="" />
+            <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422809/block_menu_izbguv.gif" alt="Plus GIF" />
+            <img className="w-full h-full md:w-36 md:h-28 hover:scale-110 " src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422860/PLUS2_u5y1xy.png" alt="" />
               </div>
           </div>
         </div>

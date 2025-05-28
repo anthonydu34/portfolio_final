@@ -18,11 +18,12 @@ function page() {
       <div className='w-full h-full flex justify-center items-center flex-col animation-jedeviensfou'>
         <StarsAnimation />
         <div className=' h-[30vh]  w-full md:h-[45vh] flex justify-center items-end '>
-          <img src="logo.png" alt="" className='h-[15vh]  md:h-[25vh] w-auto '/>
+          <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422853/logo_dgl2gf.png" alt="" className='h-[15vh]  md:h-[25vh] w-auto '/>
+          
         </div>
         <div className='w-full h-[75vh] md:h-[70vh] flex md:w-[60vw] justify-center items-start  '>
           <div className=' w-full h-[60vh] md:w-[60%] md:h-[90%] flex justify-center items-center flex-col'>
-            <a href="https://www.instagram.com/alicxous/"> <img src="contact_typo.png" alt="" className=' w-[auto] h-[40%] md:h-[60%] '/></a>
+            <a href="https://www.instagram.com/alicxous/"> <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422811/contact_typo_ywqylq.png" alt="" className=' w-[auto] h-[40%] md:h-[60%] '/></a>
             {/* <div className='w-full h-full '>
               <div className='w-full h-[25%]  flex items-center justify-start '>
                 <div className='w-[75%] flex items-center justify-start'>
