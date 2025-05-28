@@ -1,25 +1,15 @@
-'use client'
-import React, { useEffect, useState } from 'react'
+
+import React from 'react'
 
 function Page() {
-  const [isMobile, setIsMobile] = useState(false);
-
-  useEffect(() => {
-    const checkMobile = () => {
-      setIsMobile(window.innerWidth <= 768 || /Mobi|Android/i.test(navigator.userAgent));
-    };
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-    return () => window.removeEventListener('resize', checkMobile);
-  }, []);
-
+ 
   return (
     <div className='relative z-0 w-screen h-[800vh] overflow-x-hidden '>
       {/* section 5 (page2)*/}
 
           <div className='w-screen h-[full] bg-[#002bff]  overflow-hidden sm:overflow-visible sm:h-[full] '>
             <div className='w-[100vw] h-[full]  flex justify-center flex-col relative sm:h-[full]'>
-              <img src="creation8_1.png" alt="" className='w-auto h-[50%] sm:h-[100vh]'  />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation8_1_rlctjs.png" alt="" className='w-auto h-[50%] sm:h-[100vh]'  />
                     {/* card */}
                     <div className='absolute w-[20vw] h-[7vh] flex mb-86 bg-white z-50 right-[14vw]   sm:top-[8vh] sm:right-[10vh] 2xl:right-[15vh] flex-col sm:w-[22vw] sm:h-[15vh]  '>
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-5 sm:h-7 bg-[#4c64f0] flex  justify-between '>
@@ -30,7 +20,7 @@ function Page() {
                               <h1 className='text-xs  font-[Impact] text-black  sm:text-xl '>GUM X BETC</h1>
                             </div>
                     </div>
-              <img src="creation8_2.png" alt=""  className='w-[100%] scale-125 sm:scale-100 h-auto'/>
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation8_2_asclty.png" alt=""  className='w-[100%] scale-125 sm:scale-100 h-auto'/>
                     
                           {/* card */}
                           <div className='absolute w-[30vw] h-[8vh] flex mb-62 bg-white z-30 right-[2vw]  flex-col sm:w-[25vw] sm:h-[12vh] sm:top-[20vh] sm:right-[2vw] '>
@@ -47,7 +37,7 @@ function Page() {
 
           </div>
           <div className='w-screen h-[50vh] sm:h-[100vh] bg-[#002bff] flex justify-center'>
-            <img src="creation8_3.png" alt="" className='w-auto h-[100%] sm:h-[100vh]' />
+            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422827/creation8_3_se478v.png" alt="" className='w-auto h-[100%] sm:h-[100vh]' />
                   {/* card */}
                   <div className='absolute w-[30vw] h-[9vh] flex mt-10 bg-white z-50 right-[2vw] flex-col sm:w-[20vw] sm:right-[2vw] sm:h-[12vh]   '>
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#4c64f0] flex  justify-between '>
@@ -61,7 +51,7 @@ function Page() {
           </div>
 
             <div className='w-screen h-[55vh] sm:h-[100vh]  '>
-              <video src="/creation8_5.mp4" className="w-full h-full object-cover" autoPlay loop
+              <video src="https://res.cloudinary.com/dls80utio/video/upload/q_auto,f_auto/f_auto,q_auto/creation8_5_pituau.mp4" className="w-full h-full object-cover" autoPlay loop
                 muted>
                   
               </video>
@@ -76,12 +66,12 @@ function Page() {
                                 </div>
                     </div>
               <div className='absolute translate-x-[2vw] -translate-y-[47vh] sm:translate-x-[16vw] sm:-translate-y-[80vh] xl:translate-x-[45vh] z-50'>
-                <img src="creation8_6.png" alt="" className='w-[66vw] h-[33vh] sm:h-[55vh] sm:w-auto' />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png" alt="" className='w-[66vw] h-[33vh] sm:h-[55vh] sm:w-auto' />
               </div>
             </div> 
             {/* section 6 */}
             <div className='w-screen  bg-red-500  '>
-              <img src="creation9_1.png" alt="" />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422830/creation9_1_khxcam.png" alt="" />
             </div>
       {/* section 2 */}
         <div className='w-screen  '>
@@ -118,12 +108,12 @@ function Page() {
 
             <div className='w-screen h-[40vh] sm:h-[100vh] '>
               <div className='w-full h-full flex justify-center items-center'  style={{
-        backgroundImage: "url('/creationvv21_2.jpg')",
+        backgroundImage: "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422834/creationvv21_2_plqrqj.jpg')",
         backgroundSize: "100% 100%",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center", }}>
           <div className='w-[80%] h-[80%] flex justify-center items-center'>  
-            <img src="creationv21_1.png" alt="" />
+            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422833/creationv21_1_gor5bb.png" alt="" />
           </div>
                 
               </div>
@@ -155,7 +145,7 @@ function Page() {
             
             <div className='w-screen h-[60vh] bg-black sm:h-[110vh] sm:flex '>
               <div className='w-[100%] sm:w-[70%] '>
-                <img src="creation_img100.png" alt="" className='w-full h-auto' />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422833/creation_img100_nc0xit.png" alt="" className='w-full h-auto' />
               </div>
               <div className='w-screen h-[50%]  flex justify-center items-center flex-col sm:w-[30%] '>
                 <p className=' font-[horizon] text-2xl lg:text-7xl '>VOGUING </p> 
@@ -185,11 +175,15 @@ function Page() {
         <div className='w-[100vw] h-[50vh]  flex justify-end md:h-[100vh] '>
           
           <div className='absolute left-2 pt-16 z-10 sm:top[0vh] sm:left-[18vw] xl:pt-32'>
-            <video src="creation1_4.mp4" className="w-[20vw] h-auto md:w-[15vw] " autoPlay  
-            muted
-            loop
-              playsInline
-              />
+          <video
+  src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creation1_4_qzdcj2.mp4"
+  className="w-[20vw] h-auto md:w-[15vw]"
+  autoPlay
+  muted
+  loop
+  playsInline
+/>
+
           </div>
           <div className='w-[85vw] h-[30vh]  sm:pl-[10vh] z-20 sm:w-[80vw]'>
             <img src="creation1_2.png" alt="" className="w-full  sm:w-[90%] h-auto" />
@@ -254,7 +248,7 @@ function Page() {
         <div className='w-screen h-[100vh]  sm:flex sm:flex-row' >
           <div className='w-[100%] h-[50%]  sm:h-[100vh]  sm:w-[50%]'> 
             <div className='w-[100%] h-[100%] flex justify-center items-center flex-col'>
-              <img src="section2_1.png" alt="" className='w-[60%] h-auto sm:w-[60%]'  />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422872/section2_1_p3mmlw.png" alt="" className='w-[60%] h-auto sm:w-[60%]'  />
                   {/* card */}
                     <div className='absolute w-[40vw] h-[9vh] flex mb-25 sm:mb-72 bg-white z-50 left-10 flex-col sm:w-[25vw] sm:h-[12vh]  sm:translate-x-[2vw] sm:-translate-y-[6vh] xl:translate-x-[2vw] -translate-y-[10vh] xl:w-[15vw] '>
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-7  flex bg-[#f764df]  justify-between '>
@@ -268,7 +262,7 @@ function Page() {
                     </div>
               </div>
               <div className='absolute w-[40%] h-26 z-50   mb-56 translate-x-52 -translate-y-46 pb-60 sm:w-[20%] sm:translate-x-[25vw] sm:-translate-y-105 '>
-                <img src="creation5_2.png" alt="" />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422822/creation5_2_tukptm.png" alt="" />
               </div>
           </div>
 
@@ -298,7 +292,7 @@ function Page() {
             <div className='w-[100vw] h-[70vh]  flex justify-center sm:justify-start items-center sm:h-[45vh]'>
               <div className='w-[90%] h-[90%] flex justify-center items-center'>
                 <img
-                  src={isMobile ? "pubordi.png" : "pubordi.png"}
+                  src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422868/pubordi_mggsqx.png"
                   alt=""
                   className='w-[90%] h-auto sm:w-[50%] '
                 />
@@ -336,11 +330,11 @@ function Page() {
                     </div>
                   </div>
                   <div className='w-full h-[80%] sm:w-[100%] sm:flex sm:justify-start sm:items-end sm:flex-col'> 
-                    <video src="creationAAAH2.mp4" className='w-[70%] sm:w-[90%] xl:w-[95%] 2xl:w-[80%] ' autoPlay loop
+                    <video src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationAAAH2_jce4ag.mp4" className='w-[70%] sm:w-[90%] xl:w-[95%] 2xl:w-[80%] ' autoPlay loop
                 muted
                 playsInline></video>
                 <div className='absolute h-[30h] w-[30vw] -translate-x-[15vw] -translate-y-[26vh] sm:-translate-x-[40vw] sm:-translate-y-[10vh] xl:-translate-x-[45vw] xl:-translate-y-[15vh] 2xl:-translate-x-[40vw] 2xl:-translate-y-[10vh] z-50'>
-                  <img src="creationAAAH.jpg" alt="" className='h-[10vh] sm:h-[20vh] xl:h-[25vh] 2xl:h-[35vh] w-auto ' />
+                  <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422830/creationAAAH_ty83a3.jpg" alt="" className='h-[10vh] sm:h-[20vh] xl:h-[25vh] 2xl:h-[35vh] w-auto ' />
                 </div>
                   </div>
                 </div>
@@ -348,9 +342,15 @@ function Page() {
             <div className='w-screen h-[65%]  sm:w-[40%] sm:h-screen ' >
                 <div className='w-[100%] h-[100%] flex justify-start sm:items-start'>
                   <div className='w-[80%] h-[90%] flex justify-center items-center sm:w-[100%] sm:h-[100vh]'>
-                      <video src="creationAAAH3.mp4"  className='w-[60%] h-auto sm:w-auto sm:h-[45vh] mb-[11vh] xl:h-[48vh] xl:mb-[5vh] 2xl:h-[65vh] 2xl:-mb-[10vh] ' autoPlay loop
-                    muted
-                    playsInline/>
+                      <video
+  src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationAAAH3_cezjcq.mp4"
+  className="w-[60%] h-auto sm:w-auto sm:h-[45vh] mb-[11vh] xl:h-[48vh] xl:mb-[5vh] 2xl:h-[65vh] 2xl:-mb-[10vh]"
+  autoPlay
+  loop
+  muted
+  playsInline
+/>
+
                     {/* card */}
                     <div className='absolute w-[40vw] h-[9vh] flex mb-72 sm:mb-72 bg-white z-50 left-40 flex-col sm:w-[17vw] sm:h-[9vh]  sm:translate-x-[65vw] sm:-translate-y-[12vh] xl:translate-x-[72vw] -translate-y-[10vh] xl:w-[15vw] 2xl:translate-x-[75vw]'>
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#ff040f] flex  justify-between '>
@@ -385,18 +385,18 @@ function Page() {
                         </div>
                     <div className=' w-[100%] h-[80%] flex justify-center items-center sm:justify-center flex-col sm:h-[100vh] xl:h-[70%] xl:pt-[2vh]  '> 
                         
-                      <video src="creationfin.mp4" loop autoPlay muted playsInline className='h-[80%] w-auto sm:h-[60%] xl:h-[75%]'></video>
+                      <video src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin_cs5oo9.mp4" loop autoPlay muted playsInline className='h-[80%] w-auto sm:h-[60%] xl:h-[75%]'></video>
                              
                     </div>
                   </div>
                   <div className='w-screen h-[60vh]  sm:h-[100vh] '>
                     <div className='w-[100%] h-[100%] flex justify-center items-center'>
-                      <video src="creationfin2.mp4" className='w-auto h-[70%]' autoPlay loop muted playsInline/>
+                      <video src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin2_p0qhjd.mp4" className='w-auto h-[70%]' autoPlay loop muted playsInline/>
                     </div>
                   </div>
                   <div className='w-screen h-[30vh]  sm:h-[100vh] '>
                     <div className='w-[100%] h-[100%] flex justify-center items-center'>
-                      <video src="creationfin.mp4" className='w-auto h-[95%] sm:h-[50%] sm:mt-[16vh] ' autoPlay loop muted playsInline/>
+                      <video src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin_cs5oo9.mp4" className='w-auto h-[95%] sm:h-[50%] sm:mt-[16vh] ' autoPlay loop muted playsInline/>
                     </div>
                   </div>
                 </div>

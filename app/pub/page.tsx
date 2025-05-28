@@ -1,18 +1,9 @@
-'use client'
-import React, { useEffect, useState } from 'react'
+
+import React from 'react'
 
 function Page() {
 
-    const [isMobile, setIsMobile] = useState(false);
-
-  useEffect(() => {
-    const checkMobile = () => {
-      setIsMobile(window.innerWidth <= 768 || /Mobi|Android/i.test(navigator.userAgent));
-    };
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-    return () => window.removeEventListener('resize', checkMobile);
-  }, []);
+  
   return (
     <div className='relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden '>
 
@@ -25,7 +16,7 @@ function Page() {
         <div className='w-creen h-[50vh] bg-[#231a1d] flex justify-center items-center sm:h-[100vh] '>
             <div className=' w-[90%] h-auto sm:w-[45%] z-0 '>
                  {/* <span className="absolute text-2xl right-[20vw] top-[11vh] sm:top-[33vh] sm:right-[35vw] lg:top-[28vh] lg:text-3xl  z-20 text-red-600 xl:text-5xl font-bold select-none cursor-pointer">×</span> */}
-                <img src="pub1_1.png" alt="" className='z-30'/>
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422860/pub1_1_zahoho.png" alt="" className='z-30'/>
                
                 
             </div>
@@ -59,10 +50,10 @@ function Page() {
             </div>
             <div className='sm:w-full sm:h-[90vh] sm:flex sm:justify-center sm:items-center'>
                 <div className='w-full h-[40vh] flex justify-center items-center sm:w-[50%] '>
-                    <img src="/partie1_1.png" alt="" className='w-[80%] h-auto'/>
+                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422854/partie1_1_cdkijt.png" alt="" className='w-[80%] h-auto'/>
                 </div>
                 <div className='w-full h-[40vh] flex justify-center items-center sm:w-[50%]'>
-                    <img src="/partie1_2.png" alt="" className='w-[80%] h-auto'/>
+                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422856/partie1_2_e3jl7y.png" alt="" className='w-[80%] h-auto'/>
                 </div>
             </div>
         </div>
@@ -73,7 +64,7 @@ function Page() {
 
         <div className='w-screen h-[35vh] bg-black sm:h-[80vh] xl:h-[80vh]' 
     style={{
-        backgroundImage: "url('/partie2_1.png')",
+        backgroundImage: "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422856/partie2_1_ls4z1l.png')",
         backgroundSize: "100% 100%",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",
@@ -98,21 +89,21 @@ function Page() {
                             </div>
            
             <div className='w-[50%] h-[20vh] flex justify-center items-center bg-[#ee5923] sm:h-[40vh]'> 
-                <img src="/partie3_1.png" className='w-[80%] h-auto ' alt="" />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422856/partie3_1_wmfjuf.png" className='w-[80%] h-auto ' alt="" />
             </div>
             <div className='w-[50%] h-[20vh] flex justify-center items-center bg-[#ee5923] sm:h-[40vh]'>
-                <img src="/partie3_2.png" alt="" className='w-[80%] h-auto ' />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422857/partie3_2_vpvam4.png" alt="" className='w-[80%] h-auto ' />
             </div>
         </div>
         
-        <div className='w-full h-[8vh] bg-[#ee5923] flex justify-end items-center sm:items-start sm:h-[25vh] ' > <img src="/partie3_4.png" className='ml-11  sm:pb-9 w-40 h-26 sm:w-[25%] sm:h-auto sm:rotate-8 ' alt="" /> </div>
+        <div className='w-full h-[8vh] bg-[#ee5923] flex justify-end items-center sm:items-start sm:h-[25vh] ' > <img src="https://res.cloudinary.com/dls80utio/image/upload/v1748422858/partie3_4_u89w7h.png" className='ml-11  sm:pb-9 w-40 h-26 sm:w-[25%] sm:h-auto sm:rotate-8 ' alt="" /> </div>
     </div>
      {/* section 4 */}
 
         {/* section 4_1 */}
         <div className=' w-screen h-[50vh] bg-[#0b1b28] flex justify-center items-center sm:h-[100vh] '>
             <div className='w-[70%] h-[70%] flex justify-center items-center'>
-                <img src="pub4_1.png" alt="" className='z-50 sm:w-[60%] sm:h-auto ' />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422862/pub4_1_o6sdpt.png" alt="" className='z-50 sm:w-[60%] sm:h-auto ' />
                 
             </div>
         </div>
@@ -120,14 +111,14 @@ function Page() {
 
 {/* section 4_2 */}
         <div className='w-screen h-[40vh] bg-[#2c5a7a]  flex flex-col  justify-center items-start sm:h-[70vh] sm:items-center 2xl:h-[100vh]'>
-            <img src="fraude.png" alt="" />
+            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422836/fraude_gdxqwj.pnghttps://res.cloudinary.com/dls80utio/image/upload/v1748422836/fraude_gdxqwj.png" alt="" />
         </div>
 
 
 
         {/* section 4_3 */}
         <div className=' w-screen h-[40vh] bg-[#15263b] sm:h-[120vh] flex justify-center items-center sm:flex sm:justify-center sm:items-center'>
-            <img src="pub4_3.png" alt="" className='sm:w-auto sm:h-[80vh] ' />
+            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422862/pub4_3_svgbw4.png" alt="" className='sm:w-auto sm:h-[80vh] ' />
         </div>
 
 
@@ -164,13 +155,13 @@ function Page() {
                                 </div>
                             </div>
                 <div className='w-[33%] h-full '>
-                    <img src="pub6_1.png" alt="" />
+                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422863/pub6_1_cp5y0u.png" alt="" />
                 </div>
                 <div className='w-[34%] h-full  flex items-center'>
-                    <img src="pub6_3.png" alt="" />
+                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422864/pub6_3_zk5wtd.png" alt="" />
                 </div>
                 <div className='w-[33%] h-full '>
-                    <img src="pub6_2.png" alt="" />
+                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422864/pub6_2_zwiuwy.png" alt="" />
                 </div>
             </div>
         </div>
@@ -180,7 +171,7 @@ function Page() {
        <div className=' w-[100vw] h-[30vh] sm:h-[100vh] bg-[#025a00] '>
         <div className="w-full h-full flex justify-center items-center">
           <img
-            src={isMobile ? "pub7_2.png" : "pub7_2.png"}
+            src="https://res.cloudinary.com/dls80utio/image/upload/v1748422865/pub7_2_c139bb.png"
             alt=""
             className="max-w-full max-h-full"
           />
@@ -188,7 +179,7 @@ function Page() {
       </div>
 
       <div className=' w-screen h-[32vh] sm:h-[115vh] bg-white '>
-        <img src="pub7_3.png" alt="" className=' sm:w-auto sm:h-[115vh]  '/>
+        <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422866/pub7_3_jtv46t.png" alt="" className=' sm:w-auto sm:h-[115vh]  '/>
       </div>
 
 
@@ -214,13 +205,13 @@ function Page() {
         <div className='w-screen h-[40vh] sm:h-[100vh]  flex justify-center items-center'>
             <div className='w-[80%] h-full flex justify-center items-center'>
                  <video
-            className=" z-30  w-[100%] h-[80%] object-cover"
-            src="/section6.mp4"
-            controls
-            muted
-            playsInline
-            
-  />
+  className="z-30 w-full h-[80%] object-cover"
+  src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/section6_r1ryht.mp4"
+  controls
+  muted
+  playsInline
+/>
+
             </div>
         </div>
 
@@ -243,14 +234,14 @@ function Page() {
                                         
                                     </div>
                                 </div>
-                 <video
-            className=" z-30  w-[100%] h-[80%] object-cover"
-            src="/partie7.mp4"
-            controls
-            muted
-            playsInline
-            
-  />
+               <video
+  className="z-30 w-full h-[80%] object-cover"
+  src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/partie7_ayib4d.mp4"
+  controls
+  muted
+  playsInline
+/>
+
 
        </div>
        </div>
