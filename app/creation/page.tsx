@@ -83,7 +83,7 @@ function Page() {
               <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422811/creation10_1_qu3wrb.png" alt="" />
 
                   {/* card */}
-                    <div className='absolute w-[40vw] h-[9vh] flex -translate-y-45 translate-x-10   bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh] sm:-translate-y-[60vh] sm:translate-x-10'>
+                    <div className='absolute w-[40vw] h-[9vh] flex -translate-y-45 translate-x-10   bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh] sm:-translate-y-[60vh] sm:translate-x-30  2xl:-translate-y-[90vh]'>
                         <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between '>
                           <h1 className='text-xl  font-[Impact] text-white'>SPRYNG </h1>
                           <h1 className='text-base  font-bold text-white'>X</h1>
@@ -235,13 +235,13 @@ function Page() {
           </div>
 
           {/* card */}
-          <div className='absolute w-[40vw] h-[9vh] flex mb-72 bg-white z-50 left-10 flex-col sm:w-[30vw] sm:h-[10vh]  sm:left-2/8 sm:-translate-y-[5vh] xl:-translate-y-[10vh] '> 
+          <div className='absolute w-[40vw] h-[9vh] flex mb-72 bg-white z-50 left-10 flex-col sm:w-[20vw] sm:h-[10vh]  sm:left-2/8 sm:-translate-y-[5vh] xl:-translate-y-[10vh] '> 
                       <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between '>
-                        <h1 className='text-base pt-1  font-[Impact] text-white'>COVER </h1>
-                        <h1 className='text-xs pt-1 font-[Impact] text-white'>X</h1>
+                        <h1 className='text-base pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>COVER </h1>
+                        <h1 className='text-xs pt-1 font-[Impact] sm:pt-0 sm:text-base text-white'>X</h1>
                       </div>
                       <div className='w-[100%] h-[75%] flex justify-center items-center  sm:justify-start sm:pl-4'>
-                        <h1 className='text-xs font-[Impact] text-black  sm:text-xl '>ANTA -digital diva diary</h1>
+                        <h1 className='text-xs font-[Impact] text-black  sm:text-base xl:text-2xl '>ANTA -digital diva diary</h1>
                       </div>
           </div>
 
