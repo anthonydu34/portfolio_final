@@ -118,7 +118,7 @@ function Page() {
       <div
     className="absolute inset-0 z-30 pointer-events-none w-full min-h-screen   h-full   "
     style={{
-        backgroundImage: "url('/tv-frame.png')",
+        backgroundImage: "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422876/tv-frame_ff7ome.png')",
         backgroundSize: "100% 100%",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",
