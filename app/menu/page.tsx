@@ -147,7 +147,11 @@ function Page() {
     }}>
             <div className='w-[56%] h-[55%] left-0 grid grid-cols-1 grid-rows-5 md:grid-cols-3 md:grid-rows-2 gap-4 mt-10'>
               <div className='w-full h-full flex justify-start items-end'>
-              <div className="flex justify-start hover:scale-110 items-center cursor-pointer md:items-end md:w-72  md:h-72" onClick={() => router.push("/creation")}>  
+              <div className="flex justify-start hover:scale-110 items-center cursor-pointer md:items-end md:w-72  md:h-72" 
+     onClick={() => {
+         router.push("/creation");
+         window.scrollTo(0, 0); // Force scroll to top
+     }}>  
                 <div className='w-full h-full flex justify-end items-center flex-col '>
                   <img className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200 " src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422810/clef2_tb6cou.gif" alt="Création GIF" />
                   <img className="w-20 h-20 md:w-36 md:h-28" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422816/creation2_khuvad.png" alt="" />
@@ -155,7 +159,11 @@ function Page() {
               </div>
             </div>
             <div className='w-full h-full flex justify-start items-end'>
-              <div className="flex  left-0 justify-center hover:scale-110 items-center cursor-pointer md:justify-center md:items-end md:w-72  md:h-72" onClick={() => router.push("/pub")}> 
+              <div className="flex left-0 justify-center hover:scale-110 items-center cursor-pointer md:justify-center md:items-end md:w-72  md:h-72" 
+     onClick={() => {
+         router.push("/pub");
+         window.scrollTo(0, 0); // Force scroll to top
+     }}> 
                 <div className='w-full h-full flex justify-end items-center flex-col '>
                   <img className="w-20 md:w-10 md:h-10 mb-1 scale-200 rotate-[180deg]" src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422870/pub_gif41_xkj7z2.gif" alt="Pub GIF" />
                   <img className="w-20 h-20 md:w-36 md:h-28 " src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422861/PUB2_y3rft0.png" alt="" />

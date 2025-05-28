@@ -1,8 +1,12 @@
+"use client";
+import React, { useEffect }  from 'react'
 
-import React from 'react'
 
 function Page() {
 
+  useEffect(() => {
+      window.scrollTo(0, 0); // Force scroll to top when the page is mounted
+    }, []);
   
   return (
     <div className='relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden animation-jedeviensfou'>

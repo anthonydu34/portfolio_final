@@ -1,7 +1,12 @@
-
-import React from 'react'
+"use client";
+import React, { useEffect }  from 'react'
 
 function Page() {
+
+   useEffect(() => {
+    window.scrollTo(0, 0); // Force scroll to top when the page is mounted
+  }, []);
+
  
   return (
     <div className='relative z-0 w-screen h-[800vh] overflow-x-hidden animation-jedeviensfou '>
@@ -11,26 +16,26 @@ function Page() {
             <div className='w-[100vw] h-[full]  flex justify-center flex-col relative sm:h-[full]'>
               <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation8_1_rlctjs.png" alt="" className='w-auto h-[50%] sm:h-[100vh]'  />
                     {/* card */}
-                    <div className='absolute w-[20vw] h-[7vh] flex mb-86 bg-white z-50 right-[14vw]   sm:top-[8vh] sm:right-[10vh] 2xl:right-[15vh] flex-col sm:w-[22vw] sm:h-[15vh]  '>
-                            <div className='w-[100%] pl-4 pr-4 pb-4 h-5 sm:h-7 bg-[#4c64f0] flex  justify-between '>
-                              <h1 className=' text-xs  sm:text-base pt-1  font-[Impact] text-white'>BRIEF </h1>
-                              <h1 className=' text-[10px] font-[Impact] sm:text-xs pt-1 pl-7 text-white'>X</h1>
+                    <div className='absolute w-[20vw] h-[7vh] flex mb-86 bg-white z-50 right-[14vw]   sm:top-[8vh] sm:right-[10vh] 2xl:right-[20vh] flex-col sm:w-[22vw] sm:h-[12vh] xl:h-[10vh]  2xl:h-[12vh] 2xl:w-[18vw] '>
+                            <div className='w-[100%] pl-2 pr-4 pb-4 h-5 sm:h-7 bg-[#4c64f0] flex  justify-between '>
+                              <h1 className=' text-xs  sm:text-xl pt-0.5 xl:pt-0  font-[Impact] text-white xl:text-2xl'>BRIEF </h1>
+                              <h1 className=' text-[10px]  sm:text-xs pt-0.5 pl-10 text-white 2xl:text-base'>X</h1>
                             </div>
-                            <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
-                              <h1 className='text-xs  font-[Impact] text-black  sm:text-xl '>GUM X BETC</h1>
+                            <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-center sm:pl-4'>
+                              <h1 className='text-xs  font-[Impact] text-black  sm:text-base xl:text-xl '>GUM X BETC</h1>
                             </div>
                     </div>
               <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation8_2_asclty.png" alt=""  className='w-[100%] scale-125 sm:scale-100 h-auto'/>
                     
                           {/* card */}
-                          <div className='absolute w-[30vw] h-[8vh] flex mb-62 bg-white z-30 right-[2vw]  flex-col sm:w-[25vw] sm:h-[12vh] sm:top-[20vh] sm:right-[2vw] '>
+                          <div className='absolute w-[30vw] h-[8vh] flex mb-62 bg-white z-30 right-[2vw]  flex-col sm:w-[25vw] sm:h-[8vh] sm:top-[17vh] sm:right-[2vw] xl:top-[16vh] 2xl:top-[18vh] 2xl:w-[20vw] 2xl:right-[5vw] 2xl:h-[10vh]'>
                                         <div className='w-[100%] pl-4 pr-1 pb-4 h-4 sm:h-7 bg-[#4c64f0] flex  justify-end'>
                                           <h1 className='text-base pt-1  font-bold text-white'></h1>
-                                          <h1 className='text-xs  font-bold  pb-5 text-white'>X</h1>
+                                          <h1 className='text-xs    pb-5 text-white 2xl:text-base 2xl:pr-1'>X</h1>
                                         </div>
                                         <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
-                                          <h1 className='text-[8px]  font-[Arial] text-blue-600  sm:text-base '>Encourager tous nos collaborateurs 
-                                                        à choisir les escaliers plutôt que l’ascenseur. </h1>
+                                          <h1 className='text-[8px]  font-[Arial] text-blue-600  sm:text-xs xl:text-[14px] '>Encourager tous nos collaborateurs 
+                                                        à choisir les escaliers plutôt que l&apos;ascenseur. </h1>
                                         </div>
                           </div>
             </div>
@@ -56,17 +61,17 @@ function Page() {
                   
               </video>
                                 {/* card */}
-                                <div className='absolute w-[50vw] h-[6vh] flex mb-10 bg-white z-50 left-10 flex-col -translate-y-15 sm:w-[30vw] sm:h-[15vh]  sm:translate-x-20 sm:-translate-y-40 '>
-                                          <div className='w-[100%] pl-4 pr-2 pb-1 h-4 sm:h-5 bg-[#4c64f0] flex  justify-end '>
+                                <div className='absolute w-[50vw] h-[6vh] flex mb-10 bg-white z-50 left-10 flex-col -translate-y-15 sm:w-[30vw] sm:h-[12vh]  sm:translate-x-20 sm:-translate-y-40 xl:h-[10vh] '>
+                                          <div className='w-[100%] pl-4 pb-1 h-4 sm:h-5 bg-[#4c64f0] flex  justify-end '>
                                             <h1 className='text-base pt-1  font-bold text-white'></h1>
-                                            <h1 className='text-xs pb-1 pl-5 font-bold text-white flex justify-end'>X</h1>
+                                            <h1 className='text-xs pt-0.5 pl-5 mr-0.5 font-bold text-white flex justify-end'>X</h1>
                                           </div>
                                           <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
-                                            <h1 className='text-xs   text-black  sm:text-xl '>Declinaison avec un vinyle.</h1>
+                                            <h1 className='text-xs   text-black font-bold sm:text-xl '>Declinaison avec un vinyle.</h1>
                                 </div>
                     </div>
-              <div className='absolute translate-x-[2vw] -translate-y-[47vh] sm:translate-x-[16vw] sm:-translate-y-[80vh] xl:translate-x-[45vh] z-50'>
-                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png" alt="" className='w-[60vw] h-[33vh] sm:h-[55vh] sm:w-auto' />
+              <div className='absolute translate-x-[2vw] -translate-y-[43vh] sm:translate-x-[16vw] sm:-translate-y-[80vh] xl:translate-x-[23vh] z-50'>
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png" alt="" className='w-[66vw] h-auto sm:h-[55vh] sm:w-auto' />
               </div>
             </div> 
             {/* section 6 */}
@@ -112,7 +117,7 @@ function Page() {
         backgroundSize: "100% 100%",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center", }}>
-          <div className='w-[80%] h-[80%] flex justify-center items-center'>  
+          <div className='w-[80%] h-[80%] flex justify-center items-center 2xl:w-[60%]'>  
             <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422833/creationv21_1_gor5bb.png" alt="" />
           </div>
                 
@@ -210,7 +215,7 @@ function Page() {
           </div>
 
           {/* card */}
-          <div className='absolute w-[60vw] h-[9vh] flex left-28 mb-72 bg-white z-40 flex-col sm:w-[20vw] sm:h-[10vh]  top-18 sm:top-[22vh] xl:top-[15vh] sm:left-2/3 '>
+          <div className='absolute w-[60vw] h-[9vh] flex left-[40vw] mb-72 bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh]  top-18 sm:top-[21vh] xl:top-[20vh] sm:left-2/3 '>
             <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between '>
               <h1 className='text-xl  font-bold text-white'>ANIMATION TYPO </h1>
               <h1 className='text-base  font-bold text-white'>X</h1>
@@ -235,7 +240,7 @@ function Page() {
                         <h1 className='text-base pt-1  font-[Impact] text-white'>COVER </h1>
                         <h1 className='text-xs pt-1 font-[Impact] text-white'>X</h1>
                       </div>
-                      <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
+                      <div className='w-[100%] h-[75%] flex justify-center items-center  sm:justify-start sm:pl-4'>
                         <h1 className='text-xs font-[Impact] text-black  sm:text-xl '>ANTA -digital diva diary</h1>
                       </div>
           </div>
@@ -250,18 +255,18 @@ function Page() {
             <div className='w-[100%] h-[100%] flex justify-center items-center flex-col'>
               <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422872/section2_1_p3mmlw.png" alt="" className='w-[60%] h-auto sm:w-[60%]'  />
                   {/* card */}
-                    <div className='absolute w-[40vw] h-[9vh] flex mb-25 sm:mb-72 bg-white z-50 left-10 flex-col sm:w-[25vw] sm:h-[12vh]  sm:translate-x-[2vw] sm:-translate-y-[6vh] xl:translate-x-[2vw] -translate-y-[10vh] xl:w-[15vw] '>
+                    <div className='absolute w-[40vw] h-[9vh] flex mb-25 sm:mb-72 bg-white z-50 left-10 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh] sm:translate-x-[2vw] sm:-translate-y-[6vh] xl:translate-x-[2vw] -translate-y-[10vh] xl:w-[15vw] 2xl:-translate-y-[15vh] '>
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-7  flex bg-[#f764df]  justify-between '>
-                              <h1 className='text-base pt-1  font-bold text-white'>COVER </h1>
-                              <h1 className='text-xs pt-1 font-bold text-white'>X</h1>
+                              <h1 className='text-base pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>COVER </h1>
+                              <h1 className='text-xs pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>X</h1>
                             </div>
-                            <div className='w-[100%] xl:pt-3 h-[75%] flex justify-center items-center sm:justify-start sm:pl-4 flex-col'>
-                              <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline'>COVER </h1>
-                              <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline '>KILLEMV - DOWN </h1>
+                            <div className='w-[100%] xl:pt-1 h-[75%] flex justify-center items-center sm:justify-start sm:pl-4 flex-col 2xl:justify-center 2xl:pt-1'>
+                              <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base'>COVER </h1>
+                              <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base '>KILLEMV - DOWN </h1>
                             </div>
                     </div>
               </div>
-              <div className='absolute w-[40%] h-26 z-50   mb-56 translate-x-52 -translate-y-46 pb-60 sm:w-[20%] sm:translate-x-[25vw] sm:-translate-y-105 '>
+              <div className='absolute w-[40%] h-26 z-50   mb-56 translate-x-52 -translate-y-46 pb-60 sm:w-[20%] sm:translate-x-[25vw] xl:w-[25%] sm:-translate-y-105 xl:translate-x-[25vw] xl:-translate-y-[45vh]'>
                 <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422822/creation5_2_tukptm.png" alt="" />
               </div>
           </div>
@@ -269,15 +274,18 @@ function Page() {
            <div className='w-[100%] h-[50%]  sm:w-[50%] sm:h-[100vh]  '>
             <div className='w-[100%] h-[100%] flex justify-center items-center '>
               <img src="section3_1.png" alt="" className='w-[60%] h-auto sm:w-[60%]' />
+              <div className='absolute -translate-x-[18vw] translate-y-[10vh] sm:-translate-x-[10vw]  sm:translate-y-[14vh] xl:-translate-x-[8vw]  xl:translate-y-[22vh] 2xl:-translate-x-[8vw]  2xl:translate-y-[30vh]'>
+                <img src="section3_2.png" alt="" className=' h-56 rotate-30 sm:h-66 xl:h-110 2xl:h-160' />
+              </div>
                   {/* card */}
-                    <div className='absolute w-[40vw] h-[9vh] flex mb-20 sm:mb-72 bg-white z-50 left-55 flex-col sm:w-[25vw] sm:h-[12vh]  sm:translate-x-[50vw] sm:-translate-y-[6vh] xl:translate-x-[65vw] -translate-y-[10vh] xl:w-[15vw]'>
+                    <div className='absolute w-[40vw] h-[9vh] flex mb-20 sm:mb-72 bg-white z-50 left-55 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh]  sm:translate-x-[50vw] sm:-translate-y-[6vh] xl:translate-x-[65vw] -translate-y-[10vh] xl:w-[15vw] 2xl:translate-x-[70vw] 2xl:-translate-y-[15vh]'> 
                             <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between '>
-                              <h1 className='text-base pt-1  font-[Impact] text-white'>COVER </h1>
-                              <h1 className='text-xs pt-1 font-[Impact] text-white'>X</h1>
+                              <h1 className='text-base pt-1  font-[Impact] sm:text-xl sm:pt-0 text-white'>COVER </h1>
+                              <h1 className='text-xs pt-1 font-[Impact] sm:text-xl sm:pt-0 text-white'>X</h1>
                             </div>
                             <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4 sm:flex-col '>
-                              <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline'>COVER </h1>
-                              <h1 className='text-xs  font-[Impact] underline text-black  sm:text-xl '>CARLA GENUS - snt lrnt </h1>
+                              <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base'>COVER </h1>
+                              <h1 className='text-xs  font-[Impact] underline text-black  sm:text-xl 2xl:text-base '>CARLA GENUS - snt lrnt </h1>
                             </div>
                     </div>
               </div>
@@ -289,7 +297,7 @@ function Page() {
 
         {/* section 3 */}
           
-            <div className='w-[100vw] h-[70vh]  flex justify-center sm:justify-start items-center sm:h-[45vh]'>
+            <div className='w-[100vw] h-[70vh]  flex justify-center sm:justify-center items-center sm:h-[65vh]'>
               <div className='w-[90%] h-[90%] flex justify-center items-center'>
                 <img
                   src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422868/pubordi_mggsqx.png"
