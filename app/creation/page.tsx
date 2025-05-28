@@ -70,8 +70,8 @@ function Page() {
                                             <h1 className='text-xs   text-black font-bold sm:text-xl '>Declinaison avec un vinyle.</h1>
                                 </div>
                     </div>
-              <div className='absolute translate-x-[2vw] -translate-y-[43vh] sm:translate-x-[16vw] sm:-translate-y-[80vh] xl:translate-x-[23vh] z-50'>
-                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png" alt="" className='w-[66vw] h-auto sm:h-[55vh] sm:w-auto' />
+              <div className='absolute translate-x-[2vw] -translate-y-[43vh] sm:translate-x-[16vw] sm:-translate-y-[80vh] xl:translate-x-[23vh] 2xl:translate-x-[28vw] 2xl:-translate-y-[83vh] z-50'>
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png" alt="" className='w-[66vw] h-auto sm:h-[55vh] sm:w-auto 2xl:h-[60vh] 2xl:w-auto' />
               </div>
             </div> 
             {/* section 6 */}
@@ -215,7 +215,7 @@ function Page() {
           </div>
 
           {/* card */}
-          <div className='absolute w-[60vw] h-[9vh] flex left-[40vw] mb-72 bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh]  top-18 sm:top-[21vh] xl:top-[20vh] sm:left-2/3 '>
+          <div className='absolute w-[60vw] h-[9vh] flex left-[40vw] mb-72 bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh]  top-18 sm:top-[21vh] xl:top-[20vh] sm:left-2/3 2xl:top-[8vh] '>
             <div className='w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between '>
               <h1 className='text-xl  font-bold text-white'>ANIMATION TYPO </h1>
               <h1 className='text-base  font-bold text-white'>X</h1>
