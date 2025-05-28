@@ -193,7 +193,7 @@ function Page() {
       {/* section 1 */}
       </div>
       <div className='w-screen h-[60vh] sm:h-screen bg-[#ed26d5] flex justify-center items-center'>
-        <img src="creation2_12.png" alt="" className='w-auto h-[40vh] sm:h-[80vh]' />
+        <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422823/creation2_12_sizzqh.png" alt="" className='w-auto h-[40vh] sm:h-[80vh] z-50' />
       </div>
 
       {/* section 2 */}
@@ -309,13 +309,13 @@ function Page() {
 
           <div className='w-screen h-[50vh] sm:h-[160vh] bg-white flex justify-center flex-col'>
             <div className=' w-[80%] sm:w-screen sm:h-[80vh]  flex justify-center'>
-              <img src="creation7_4.png" alt="" />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422825/creation7_4_gchykk.png" alt="" />
             </div>
             <div className=' w-[80%] sm:w-screen sm:h-[40vh] flex justify-center'>
-              <img src="creation7_5.png" alt="" />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422825/creation7_5_cl0pih.png" alt="" />
             </div>
             <div className='  w-[80%] sm:w-screen sm:h-[40vh]  flex justify-center'>
-              <img src="creation7_6.png" alt="" className='mr-8'/>
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation7_6_fqnznc.png" alt="" className='mr-8'/>
             </div>
           </div>
 
