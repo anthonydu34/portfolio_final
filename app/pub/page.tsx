@@ -5,7 +5,7 @@ function Page() {
 
   
   return (
-    <div className='relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden '>
+    <div className='relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden animation-jedeviensfou'>
 
 
 

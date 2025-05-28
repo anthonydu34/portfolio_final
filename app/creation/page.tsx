@@ -4,7 +4,7 @@ import React from 'react'
 function Page() {
  
   return (
-    <div className='relative z-0 w-screen h-[800vh] overflow-x-hidden '>
+    <div className='relative z-0 w-screen h-[800vh] overflow-x-hidden animation-jedeviensfou '>
       {/* section 5 (page2)*/}
 
           <div className='w-screen h-[full] bg-[#002bff]  overflow-hidden sm:overflow-visible sm:h-[full] '>
