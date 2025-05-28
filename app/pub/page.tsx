@@ -111,7 +111,7 @@ function Page() {
 
 {/* section 4_2 */}
         <div className='w-screen h-[40vh] bg-[#2c5a7a]  flex flex-col  justify-center items-start sm:h-[70vh] sm:items-center 2xl:h-[100vh]'>
-            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422836/fraude_gdxqwj.pnghttps://res.cloudinary.com/dls80utio/image/upload/v1748422836/fraude_gdxqwj.png" alt="" />
+            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422836/fraude_gdxqwj.png" alt="" />
         </div>
 
 
