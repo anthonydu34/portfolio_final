@@ -66,7 +66,7 @@ function Page() {
                                 </div>
                     </div>
               <div className='absolute translate-x-[2vw] -translate-y-[47vh] sm:translate-x-[16vw] sm:-translate-y-[80vh] xl:translate-x-[45vh] z-50'>
-                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png" alt="" className='w-[66vw] h-[33vh] sm:h-[55vh] sm:w-auto' />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png" alt="" className='w-[60vw] h-[33vh] sm:h-[55vh] sm:w-auto' />
               </div>
             </div> 
             {/* section 6 */}
@@ -75,7 +75,7 @@ function Page() {
             </div>
       {/* section 2 */}
         <div className='w-screen  '>
-              <img src="creation10_1.png" alt="" />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422811/creation10_1_qu3wrb.png" alt="" />
 
                   {/* card */}
                     <div className='absolute w-[40vw] h-[9vh] flex -translate-y-45 translate-x-10   bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh] sm:-translate-y-[60vh] sm:translate-x-10'>
@@ -92,13 +92,13 @@ function Page() {
 
             {/* section 8 */}
             <div className='w-screen    '>
-              <img src="creation10_2.png" alt="" className='sm:w-screen h-auto' />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422812/creation10_2_yixw0b.png" alt="" className='sm:w-screen h-auto' />
             </div>
 
             {/* section 9 */}
             
             <div className='w-screen   '>
-              <img src="creation12_1.png" alt="" className='sm:w-screen h-auto' />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422813/creation12_1_psrutm.png" alt="" className='sm:w-screen h-auto' />
               <div className='absolute translate-x-12 -translate-y-24 sm:translate-x-[10vw] sm:-translate-y-[30vh]'>
                 <img src="creation12_2.png" alt="" className=' w-24 h-16 sm:w-[60%] sm:h-auto '/>
               </div>

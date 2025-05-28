@@ -29,11 +29,11 @@ function Page() {
                             {/* card */}
                             <div className='absolute w-[50vw] h-[10vh] flex translate-y-14 -translate-x-18 sm:-translate-x-[32vw] sm:translate-y-[35vh] sm:w-[30vh]  bg-white z-40 flex-col lg:w-[20vw] lg:h-[18vh] xl:w-[15vw] lg:translate-y-[30vh] lg:-translate-x-[38vw] 2xl:w-[18vw] 2xl:translate-y-[20vh]'>
                                 <div className='w-[100%] pl-4 pb-1 h-7 bg-[#c08981] flex  justify-between sm:items-center sm:h-12 '>
-                                    <h1 className='text-base font-[impact]  text-white   xl:text-xl 2xl:text-3xl'>DISNEY X BETC ACADEMY </h1>
+                                    <h1 className='text-base font-[impact]  text-white   xl:text-base 2xl:text-3xl'>DISNEY X BETC ACADEMY </h1>
                                     <h1 className='text-base  font-[impact] text-white sm:pr-3'>X</h1>
                                 </div>
                                 <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
-                                    <p className='text-xs  hidden text-[#c08981] font-[arial] sm:text-[14px] lg:block lg:text-[7px]  xl:text-[9px] 2xl:text-xs'>
+                                    <p className='text-xs  hidden text-[#c08981] font-[arial] sm:text-[14px] lg:block lg:text-[6px]  xl:text-[9px] 2xl:text-xs'>
                                         COMMENT FAIRE DE DISNEYLAND PARIS 
                                         UNE DESTINATION ANCRÉE 
                                         DANS LA CULTURE ET L&apos;IMAGINAIRE FRANÇAIS ? 
