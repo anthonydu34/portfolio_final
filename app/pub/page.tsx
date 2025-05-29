@@ -17,7 +17,7 @@ function Page() {
 
         {/* section 1 */}
 
-        <div className='w-creen h-[50vh] bg-[#231a1d] flex justify-center items-center sm:h-[100vh] '>
+        <div className='w-creen h-[50vh] bg-[#231a1d] flex justify-center pl-[10vw] items-center sm:h-[100vh] '>
             <div className=' w-[90%] h-auto sm:w-[45%] z-0 '>
                  {/* <span className="absolute text-2xl right-[20vw] top-[11vh] sm:top-[33vh] sm:right-[35vw] lg:top-[28vh] lg:text-3xl  z-20 text-red-600 xl:text-5xl font-bold select-none cursor-pointer">×</span> */}
                 <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422860/pub1_1_zahoho.png" alt="" className='z-30'/>
@@ -31,13 +31,13 @@ function Page() {
 
             <div className='w-full h-[10vh] flex justify-center items-center  '>
                             {/* card */}
-                            <div className='absolute w-[50vw] h-[10vh] flex translate-y-14 -translate-x-18 sm:-translate-x-[32vw] sm:translate-y-[35vh] sm:w-[30vh]  bg-white z-40 flex-col lg:w-[20vw] lg:h-[18vh] xl:w-[15vw] lg:translate-y-[30vh] lg:-translate-x-[38vw] 2xl:w-[18vw] 2xl:translate-y-[20vh]'>
-                                <div className='w-[100%] pl-4 pb-1 h-7 bg-[#c08981] flex  justify-between sm:items-center sm:h-12 '>
+                            <div className='absolute w-[50vw] h-[10vh] flex translate-y-14 -translate-x-18 sm:-translate-x-[32vw] sm:translate-y-[35vh] sm:w-[30vh]  bg-white z-40 flex-col lg:w-[20vw] lg:h-[15vh] xl:w-[15vw] lg:translate-y-[30vh] lg:-translate-x-[38vw] 2xl:w-[18vw] 2xl:translate-y-[20vh]'>
+                                <div className='w-[100%] pl-4 pb-0 h-7 lg:h-[3vh] bg-[#c08981] flex  justify-between sm:items-center sm:h-12 '>
                                     <h1 className='text-base font-[impact]  text-white   xl:text-base 2xl:text-3xl'>DISNEY X BETC ACADEMY </h1>
                                     <h1 className='text-base  font-[impact] text-white sm:pr-3'>X</h1>
                                 </div>
                                 <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
-                                    <p className='text-xs  hidden text-[#c08981] font-[arial] sm:text-[14px] lg:block lg:text-[6px]  xl:text-[9px] 2xl:text-xs'>
+                                    <p className='text-xs  hidden text-[#c08981] font-[arial] sm:text-[14px] lg:block lg:text-[9px]  xl:text-[9px] 2xl:text-xs'>
                                         COMMENT FAIRE DE DISNEYLAND PARIS 
                                         UNE DESTINATION ANCRÉE 
                                         DANS LA CULTURE ET L&apos;IMAGINAIRE FRANÇAIS ? 
@@ -66,7 +66,7 @@ function Page() {
         {/* section 2 */}
 
 
-        <div className='w-screen h-[35vh] bg-black sm:h-[80vh] xl:h-[80vh]' 
+        <div className='w-screen h-[25vh] bg-black sm:h-[65vh] xl:h-[70vh] 2xl:h-[100vh]' 
     style={{
         backgroundImage: "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422856/partie2_1_ls4z1l.png')",
         backgroundSize: "100% 100%",
@@ -77,14 +77,14 @@ function Page() {
 />
      {/* section 3 */}
     <div className='bg-[#ee5923]'>
-        <div className='w-screen h-[25vh] bg-[#ee5923] flex justify-center items-end flex-row sm:h-[70vh]'>
+        <div className='w-screen h-[25vh] bg-[#ee5923] flex justify-center items-end flex-row sm:h-[50vh]'>
                             {/* card */}
-                            <div className='absolute w-[50vw] h-[8vh] flex -translate-y-[15vh] -translate-x-18   bg-white z-40 flex-col sm:w-[20vw] sm:h-[12vh] xl:w-[20vw] xl:h-[12vh] sm:-translate-y-[40vh] sm:-translate-x-[37vw] 2xl:-translate-y-[55vh]'>
-                                <div className='w-[100%] pl-1 pb-1 h-4 bg-white flex  shadow-2xs shadow-amber-600 justify-between sm:items-center sm:h-12 '>
-                                    <h1 className='text-xs font-[impact] text-[#a478ae] sm:text-3   xl sm:pl-5 sm:pt-2 '>BRIEF DISNEY </h1>
+                            <div className='absolute w-[35vw] h-[5vh] flex -translate-y-[19vh] -translate-x-[30vw]   bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh] xl:w-[20vw] xl:h-[12vh] sm:-translate-y-[38vh] sm:-translate-x-[35vw] 2xl:-translate-y-[55vh]'>
+                                <div className='w-[100%] pl-1 pb-1 h-4 bg-white flex  shadow-2xs shadow-amber-600 justify-between sm:items-center sm:h-8 '>
+                                    <h1 className='text-xs font-[impact] text-[#a478ae] sm:text-xl sm:pl-5 sm:pt-2 '>BRIEF DISNEY </h1>
                                     <h1 className='text-xs font-[impact] text-[#a478ae] sm:pr-3 sm:text-2xl sm:pt-1'>X</h1>
                                 </div>
-                                <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start sm:pt-5 sm:pl-4'>
+                                <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start  sm:pl-4'>
                                     <p className='text-xs pl-2 text-[#a478ae] font-[arial] sm:text-2xl sm:block'>
                                         HALLOWEEN.
                                     </p>
@@ -92,15 +92,15 @@ function Page() {
                                 </div>
                             </div>
            
-            <div className='w-[50%] h-[20vh] flex justify-center items-center bg-[#ee5923] sm:h-[40vh]'> 
+            <div className='w-[50%] h-[20vh] flex justify-center items-center sm:items-end bg-[#ee5923] sm:h-[40vh]'> 
                 <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422856/partie3_1_wmfjuf.png" className='w-[80%] h-auto ' alt="" />
             </div>
-            <div className='w-[50%] h-[20vh] flex justify-center items-center bg-[#ee5923] sm:h-[40vh]'>
+            <div className='w-[50%] h-[20vh] flex justify-center items-center sm:items-end bg-[#ee5923] sm:h-[40vh]'>
                 <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422857/partie3_2_vpvam4.png" alt="" className='w-[80%] h-auto ' />
             </div>
         </div>
         
-        <div className='w-full h-[8vh] bg-[#ee5923] flex justify-end items-center sm:items-start sm:h-[25vh] ' > <img src="https://res.cloudinary.com/dls80utio/image/upload/v1748422858/partie3_4_u89w7h.png" className='ml-11  sm:pb-9 w-40 h-26 sm:w-[25%] sm:h-auto sm:rotate-8 ' alt="" /> </div>
+        <div className='w-full h-[8vh] bg-[#ee5923] flex justify-end items-center  sm:items-start sm:h-[15vh] ' > <img src="https://res.cloudinary.com/dls80utio/image/upload/v1748422858/partie3_4_u89w7h.png" className='ml-11  sm:pb-9  w-40 h-26 sm:w-[25%] sm:h-auto sm:rotate-8 ' alt="" /> </div>
     </div>
      {/* section 4 */}
 

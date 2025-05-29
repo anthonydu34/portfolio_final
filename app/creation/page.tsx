@@ -260,7 +260,7 @@ function Page() {
                               <h1 className='text-base pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>COVER </h1>
                               <h1 className='text-xs pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white'>X</h1>
                             </div>
-                            <div className='w-[100%] xl:pt-1 h-[75%] flex justify-center items-center sm:justify-start sm:pl-4 flex-col 2xl:justify-center 2xl:pt-1'>
+                            <div className='w-[100%] xl:pt-1 h-[75%] flex justify-center items-start sm:justify-start sm:pl-4 flex-col 2xl:justify-center 2xl:pt-1'>
                               <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base'>COVER </h1>
                               <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base '>KILLEMV - DOWN </h1>
                             </div>
@@ -283,7 +283,7 @@ function Page() {
                               <h1 className='text-base pt-1  font-[Impact] sm:text-xl sm:pt-0 text-white'>COVER </h1>
                               <h1 className='text-xs pt-1 font-[Impact] sm:text-xl sm:pt-0 text-white'>X</h1>
                             </div>
-                            <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start 2xl:justify-center sm:pl-4 sm:flex-col '>
+                            <div className='w-[100%] h-[75%] flex justify-start items-start sm:justify-start 2xl:justify-center sm:pl-4 sm:flex-col '>
                               <h1 className='text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base'>COVER </h1>
                               <h1 className='text-xs  font-[Impact] underline text-black  sm:text-xl 2xl:text-base '>CARLA GENUS - snt lrnt </h1>
                             </div>
