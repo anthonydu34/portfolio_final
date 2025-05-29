@@ -121,8 +121,8 @@ function Page() {
 
 
         {/* section 4_3 */}
-        <div className=' w-screen h-[40vh] bg-[#15263b] sm:h-[120vh] flex justify-center items-center sm:flex sm:justify-center sm:items-center'>
-            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422862/pub4_3_svgbw4.png" alt="" className='sm:w-auto sm:h-[80vh] ' />
+        <div className=' w-screen h-[40vh] bg-[#15263b] sm:h-[80vh] flex justify-center items-center sm:flex sm:justify-center sm:items-center'>
+            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422862/pub4_3_svgbw4.png" alt="" className='sm:w-auto sm:h-[50vh] ' />
         </div>
 
 
@@ -132,21 +132,21 @@ function Page() {
 
 
      {/* section 5 */}
-        <div className='w-screen h-[29vh] bg-[#0e100f] sm:h-[70vh] sm:overflow-hidden'>
+        <div className='w-screen h-[29vh] bg-[#0e100f] sm:h-[70vh] 2xl:h-[115vh] sm:overflow-hidden'>
             <div className='w-screen h-full  flex flex-row'>
                             {/* card */}
-                            <div className='absolute w-[35vw] h-[12vh] flex translate-y-1 translate-x-15   bg-white z-40 flex-col sm:w-[20vw] sm:h-[15vh] sm:translate-y-[10vh] sm:translate-x-[20vw]'>
-                                <div className='w-[100%] pl-1 pb-1 h-4 bg-[#eb1818] flex  shadow-2xs shadow-amber-600 justify-between sm:items-center sm:h-12 '>
-                                    <h1 className='text-xs font-[impact] text-white sm:text-xl sm:pl-5 sm:pt-2 '>CITROEN X BETC </h1>
-                                    <h1 className='text-xs font-[impact] text-white pr-1 sm:pr-3 sm:text-2xl sm:pt-1'>X</h1>
+                            <div className='absolute w-[35vw] h-[8vh] flex translate-y-1 translate-x-15   bg-white z-40 flex-col sm:w-[25vw] sm:h-[17vh] sm:translate-y-[10vh] sm:translate-x-[20vw] 2xl:w-[18vw] 2xl:h-[22vh] '>
+                                <div className='w-[100%] pl-1 pb-1 h-4 bg-[#eb1818] flex  shadow-2xs shadow-amber-600 justify-between sm:items-center sm:h-6 '>
+                                    <h1 className='text-xs font-[impact] text-white sm:text-xl sm:pl-0 sm:pt-1 '>CITROEN X BETC </h1>
+                                    <h1 className='text-xs font-[impact] text-white pr-1 sm:pr-3 sm:text-xl sm:pt-1'>X</h1>
                                 </div>
-                                <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start sm:pt-5 sm:pl-4'>
-                                    <p className='text-[10px] pl-1 text-black font-[arial] sm:text-[2xl] xl:hidden'>
+                                <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start sm:pt-0 sm:pl-0'>
+                                    <p className='text-[10px] pl-1 text-black font-[arial] sm:text-[2xl] sm:hidden'>
                                         Le brief de l&apos;agence (BETC)
                                         consistait à concevoir une
                                         typographie originale
                                     </p>
-                                    <p className='text-[10px] pl-1 text-black font-[arial]  hidden xl:block'>
+                                    <p className='text-[12px] xl:text-[17px] pl-1 text-black font-[arial] sm:pt-1 2xl:text-[18px]  hidden sm:block'>
                                         Le brief de l&apos;agence (BETC)
                                         consistait à concevoir une
                                         typographie originale, évoquant 
@@ -158,21 +158,24 @@ function Page() {
                                     
                                 </div>
                             </div>
-                <div className='w-[33%] h-full '>
+                <div className='w-[33%] h-full z-20'>
                     <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422863/pub6_1_cp5y0u.png" alt="" />
                 </div>
                 <div className='w-[34%] h-full  flex items-center'>
-                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422864/pub6_3_zk5wtd.png" alt="" />
+                    
                 </div>
-                <div className='w-[33%] h-full '>
+                <div className='w-[33%] h-full z-20'>
                     <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422864/pub6_2_zwiuwy.png" alt="" />
+                </div>
+                <div className='absolute w-[50%] sm:w-[60%] h-full translate-x-[30vw] translate-y-[10vh] sm:translate-x-[20vw] sm:translate-y-[22vh] z-0 '>
+                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422864/pub6_3_zk5wtd.png" alt="" className=' -z-10' />
                 </div>
             </div>
         </div>
 
 
         {/* section5_2 */}
-       <div className=' w-[100vw] h-[30vh] sm:h-[100vh] bg-[#025a00] '>
+       <div className=' w-[100vw] h-[30vh] sm:h-[80vh] 2xl:h-[100vh] bg-[#025a00] '>
         <div className="w-full h-full flex justify-center items-center">
           <img
             src="https://res.cloudinary.com/dls80utio/image/upload/v1748422865/pub7_2_c139bb.png"
@@ -182,22 +185,22 @@ function Page() {
         </div>
       </div>
 
-      <div className=' w-screen h-[32vh] sm:h-[115vh] bg-white '>
-        <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422866/pub7_3_jtv46t.png" alt="" className=' sm:w-auto sm:h-[115vh]  '/>
+      <div className=' w-screen h-[32vh] sm:h-[85vh] bg-white '>
+        <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422866/pub7_3_jtv46t.png" alt="" className=' sm:w-auto sm:h-[80vh] 2xl:h-[114vh]  '/>
       </div>
 
 
      {/* section 6 */}
        <div className=' bg-white '>
-            <div className='w-screen h-[3vh]  sm:h-[10vh] flex justify-center items-center'>
+            <div className='w-screen h-[0vh]  sm:h-[0vh] flex justify-center items-center'>
                             {/* card */}
-                            <div className='absolute w-[35vw] h-[10vh] flex translate-y-3 -translate-x-25   bg-[#fbf7ed] z-40 flex-col sm:w-[25vw] sm:h-[13vh] sm:translate-y-[10vh] sm:-translate-x-[30vw]'>
+                            <div className='absolute w-[35vw] h-[7vh] flex translate-y-[5vh] -translate-x-30   bg-[#fbf7ed] z-40 flex-col sm:w-[25vw] sm:h-[13vh] sm:translate-y-[10vh] sm:-translate-x-[30vw]'>
                                 <div className='w-[100%] pl-1 pb-1 h-4 bg-[#f07f15] flex  shadow-2xs  justify-between sm:items-center sm:h-12 '>
                                     <h1 className='text-xs font-[impact] text-white sm:text-xl sm:pl-5 sm:pt-2 '>LA ROCHE POSAY X BETC </h1>
                                     <h1 className='text-xs font-[impact] text-white pr-1 sm:pr-3 sm:text-2xl sm:pt-1'>X</h1>
                                 </div>
                                 <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start sm:pt-5 sm:pl-4'>
-                                    <p className='text-[15px] pl-1 text-[#f07f15] font-[arial] sm:text-xl '>
+                                    <p className='text-[15px] pl-1 text-[#f07f15] font-bold font-[arial] sm:text-xl '>
                                         Animation typo.
 
                                     </p>
@@ -206,10 +209,10 @@ function Page() {
                                 </div>
                             </div>
             </div>       
-        <div className='w-screen h-[40vh] sm:h-[100vh]  flex justify-center items-center'>
+        <div className='w-screen h-[35vh] sm:h-[70vh]  flex justify-center items-center'>
             <div className='w-[80%] h-full flex justify-center items-center'>
                  <video
-  className="z-30 w-full h-[80%] object-cover"
+  className="z-30 w-full h-[60%] sm:h-[70%] object-cover"
   src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/section6_r1ryht.mp4"
   controls
   muted
@@ -221,16 +224,16 @@ function Page() {
 
        {/* section 7 */}
 <div className=' bg-[#374681]'>
- <div className='w-screen h-[40vh] sm:h-[100vh]  flex justify-center items-center'>
+ <div className='w-screen h-[40vh] sm:h-[70vh]  flex justify-center items-center'>
             <div className='w-[80%] h-full flex justify-center items-center'>
                                 {/* card */}
-                                <div className='absolute w-[35vw] h-[8vh] flex translate-y-[15vh] translate-x-[30vw]   bg-[#fbf7ed] z-40 flex-col sm:w-[20vw] sm:h-[10vh] sm:translate-y-[40vh] sm:translate-x-[35vw]'>
-                                    <div className='w-[100%] pl-1 pb-1 h-4 bg-[#261c9b] flex  shadow-2xs  justify-between sm:items-center sm:h-12 '>
+                                <div className='absolute w-[35vw] h-[6vh] flex translate-y-[12vh] translate-x-[30vw]   bg-[#fbf7ed] z-40 flex-col sm:w-[25vw] sm:h-[10vh] sm:translate-y-[20vh] sm:translate-x-[35vw]'>
+                                    <div className='w-[100%] pl-1 pb-1 h-4 bg-[#261c9b] flex  shadow-2xs  justify-between sm:items-center sm:h-8 '>
                                         <h1 className='text-xs font-[impact] text-white sm:text-xl sm:pl-5 sm:pt-2 '>EDF X BETC </h1>
-                                        <h1 className='text-xs font-[impact] text-white pr-1 sm:pr-3 sm:text-2xl sm:pt-1'>X</h1>
+                                        <h1 className='text-xs font-[impact] text-white pr-1 sm:pr-3 sm:text-xl sm:pt-1'>X</h1>
                                     </div>
                                     <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start  sm:pl-4'>
-                                        <p className='text-[15px] pl-1 text-[#261c9b] font-[arial] sm:text-xl sm:pt-2 '>
+                                        <p className='text-[15px] pl-1 text-[#261c9b] font-[arial] sm:text-xl font-bold sm:pt-2 '>
                                             Animation.
 
                                         </p>
@@ -239,7 +242,7 @@ function Page() {
                                     </div>
                                 </div>
                <video
-  className="z-30 w-full h-[80%] object-cover"
+  className="z-30 w-full h-[60%] object-cover"
   src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/partie7_ayib4d.mp4"
   controls
   muted
