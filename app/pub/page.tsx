@@ -31,9 +31,9 @@ function Page() {
 
             <div className='w-full h-[10vh] flex justify-center items-center  '>
                             {/* card */}
-                            <div className='absolute w-[50vw] h-[10vh] flex translate-y-14 -translate-x-18 sm:-translate-x-[32vw] sm:translate-y-[35vh] sm:w-[30vh]  bg-white z-40 flex-col lg:w-[20vw] lg:h-[15vh] xl:w-[15vw] lg:translate-y-[30vh] lg:-translate-x-[38vw] 2xl:w-[18vw] 2xl:translate-y-[20vh]'>
+                            <div className='absolute w-[50vw] h-[10vh] flex translate-y-14 -translate-x-18 sm:-translate-x-[32vw] sm:translate-y-[35vh] sm:w-[30vh]  bg-white z-40 flex-col lg:w-[20vw] lg:h-[15vh] xl:w-[15vw] lg:translate-y-[30vh] lg:-translate-x-[38vw] 2xl:w-[18vw] 2xl:h-[20vh] 2xl:translate-y-[20vh]'>
                                 <div className='w-[100%] pl-4 pb-0 h-7 lg:h-[3vh] bg-[#c08981] flex  justify-between sm:items-center sm:h-12 '>
-                                    <h1 className='text-base font-[impact]  text-white   xl:text-base 2xl:text-3xl'>DISNEY X BETC ACADEMY </h1>
+                                    <h1 className='text-base font-[impact]  text-white   xl:text-base 2xl:text-xl'>DISNEY X BETC ACADEMY </h1>
                                     <h1 className='text-base  font-[impact] text-white sm:pr-3'>X</h1>
                                 </div>
                                 <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pl-4'>
@@ -79,13 +79,13 @@ function Page() {
     <div className='bg-[#ee5923]'>
         <div className='w-screen h-[25vh] bg-[#ee5923] flex justify-center items-end flex-row sm:h-[50vh]'>
                             {/* card */}
-                            <div className='absolute w-[35vw] h-[5vh] flex -translate-y-[19vh] -translate-x-[30vw]   bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh] xl:w-[20vw] xl:h-[12vh] sm:-translate-y-[38vh] sm:-translate-x-[35vw] 2xl:-translate-y-[55vh]'>
+                            <div className='absolute w-[35vw] h-[5vh] flex -translate-y-[19vh] -translate-x-[30vw]   bg-white z-40 flex-col sm:w-[25vw] sm:h-[10vh] xl:w-[20vw] xl:h-[9vh] sm:-translate-y-[38vh] sm:-translate-x-[35vw] 2xl:-translate-y-[55vh] xl:-translate-x-[38vw] xl:-translate-y-[40vh]'>
                                 <div className='w-[100%] pl-1 pb-1 h-4 bg-white flex  shadow-2xs shadow-amber-600 justify-between sm:items-center sm:h-8 '>
                                     <h1 className='text-xs font-[impact] text-[#a478ae] sm:text-xl sm:pl-5 sm:pt-2 '>BRIEF DISNEY </h1>
                                     <h1 className='text-xs font-[impact] text-[#a478ae] sm:pr-3 sm:text-2xl sm:pt-1'>X</h1>
                                 </div>
                                 <div className='w-[100%] h-[75%] flex justify-start items-center sm:justify-start sm:items-start  sm:pl-4'>
-                                    <p className='text-xs pl-2 text-[#a478ae] font-[arial] sm:text-2xl sm:block'>
+                                    <p className='text-xs pl-2 text-[#a478ae] xl:pt-1 font-[arial] sm:text-2xl sm:block'>
                                         HALLOWEEN.
                                     </p>
                                     
@@ -114,8 +114,8 @@ function Page() {
 
 
 {/* section 4_2 */}
-        <div className='w-screen h-[40vh] bg-[#2c5a7a]  flex flex-col  justify-center items-start sm:h-[70vh] sm:items-center 2xl:h-[100vh]'>
-            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422836/fraude_gdxqwj.png" alt="" />
+        <div className='w-screen h-[40vh] bg-[#2c5a7a]  flex flex-col  justify-center items-start sm:h-[50vh] sm:items-center 2xl:h-[100vh]'>
+            <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748524061/fraude2_jnbsxh.png" alt="" />
         </div>
 
 
