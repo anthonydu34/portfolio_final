@@ -25,7 +25,7 @@ function Page() {
                               <h1 className='text-xs  font-[Impact] text-black  sm:text-base xl:text-xl '>GUM X BETC</h1>
                             </div>
                     </div>
-              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation8_2_asclty.png" alt=""  className='w-[100%] scale-125 sm:scale-100 h-auto'/>
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748525025/creation8_2_a9dfhx.png" alt=""  className='w-[100%] scale-125 sm:scale-100 h-auto'/>
                     
                           {/* card */}
                           <div className='absolute w-[30vw] h-[8vh] flex mb-62 bg-white z-30 right-[2vw]  flex-col sm:w-[25vw] sm:h-[8vh] sm:top-[17vh] sm:right-[2vw] xl:top-[16vh] 2xl:top-[18vh] 2xl:w-[20vw] 2xl:right-[5vw] 2xl:h-[10vh]'>
