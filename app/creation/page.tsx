@@ -11,24 +11,26 @@ function Page() {
   return (
     <div className='relative z-0 w-screen h-[800vh] overflow-x-hidden animation-jedeviensfou '>
       {/* section 5 (page2)*/}
-
+        
           <div className='w-screen h-[full] bg-[#002bff]  overflow-hidden sm:overflow-visible sm:h-[full] '>
             <div className='w-[100vw] h-[full]  flex justify-center flex-col relative sm:h-[full]'>
-              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation8_1_rlctjs.png" alt="" className='w-auto h-[50%] sm:h-[100vh]'  />
+              <div className='w-[screen] h-[100vh] bg-[#002bff] flex justify-center items-center'>
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748526194/creation8_1_rlctjs.png" alt="" className='w-auto h-[35%] sm:h-[80vh] bg-[#002bff]'  />
+              </div>
                     {/* card */}
-                    <div className='absolute w-[20vw] h-[7vh] flex mb-86 bg-white z-50 right-[14vw]   sm:top-[8vh] sm:right-[10vh] 2xl:right-[20vh] flex-col sm:w-[22vw] sm:h-[12vh] xl:h-[10vh]  2xl:h-[12vh] 2xl:w-[18vw] '>
+                    <div className='absolute w-[20vw] h-[7vh] flex mb-86 bg-white top-[30vh] z-50 right-[14vw]   sm:top-[8vh] sm:right-[10vh] 2xl:right-[20vh] flex-col sm:w-[22vw] sm:h-[12vh] xl:h-[10vh]  2xl:h-[12vh] 2xl:w-[18vw] '>
                             <div className='w-[100%] pl-2 pr-4 pb-4 h-5 sm:h-7 bg-[#4c64f0] flex  justify-between '>
                               <h1 className=' text-xs  sm:text-xl pt-0.5 xl:pt-0  font-[Impact] text-white xl:text-2xl'>BRIEF </h1>
                               <h1 className=' text-[10px]  sm:text-xs pt-0.5 pl-10 text-white 2xl:text-base'>X</h1>
                             </div>
                             <div className='w-[100%] h-[75%] flex justify-center items-center sm:justify-center sm:pl-4'>
-                              <h1 className='text-xs  font-[Impact] text-black  sm:text-base xl:text-xl '>GUM X BETC</h1>
+                              <h1 className='text-xs  font-[Impact] text-[#002bff] font-bold  sm:text-base xl:text-xl '>GUM X BETC</h1>
                             </div>
                     </div>
               <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748525025/creation8_2_a9dfhx.png" alt=""  className='w-[100%] scale-125 sm:scale-100 h-auto'/>
                     
                           {/* card */}
-                          <div className='absolute w-[30vw] h-[8vh] flex mb-62 bg-white z-30 right-[2vw]  flex-col sm:w-[25vw] sm:h-[8vh] sm:top-[17vh] sm:right-[2vw] xl:top-[16vh] 2xl:top-[18vh] 2xl:w-[20vw] 2xl:right-[5vw] 2xl:h-[10vh]'>
+                          <div className='absolute w-[30vw] h-[8vh] flex mb-62 bg-white z-30 right-[2vw] top-[36vh]  flex-col sm:w-[25vw] sm:h-[8vh] sm:top-[17vh] sm:right-[2vw] xl:top-[16vh] 2xl:top-[18vh] 2xl:w-[20vw] 2xl:right-[5vw] 2xl:h-[10vh]'>
                                         <div className='w-[100%] pl-4 pr-1 pb-4 h-4 sm:h-7 bg-[#4c64f0] flex  justify-end'>
                                           <h1 className='text-base pt-1  font-bold text-white'></h1>
                                           <h1 className='text-xs    pb-5 text-white 2xl:text-base 2xl:pr-1'>X</h1>
