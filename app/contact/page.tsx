@@ -1,5 +1,5 @@
 import React from 'react'
-import StarsAnimation from '@/components/stars_animation'
+import StarsAnimation from '@/components/effects/StarsAnimation'
 
 
 function page() {
@@ -32,7 +32,7 @@ function page() {
               </div>
               <div className='w-full h-[25%]  flex items-center justify-start  '>
                 <div className=' w-[75%] md:w-[65%] h-full flex items-center justify-srtart'>
-                 <p className=' md:text-2xl text-white'>06 26 40 14 68 </p>
+                  <p className=' md:text-2xl text-white'>06 26 40 14 68 </p>
                 </div>
               </div>
               <div className='w-full h-[25%]  flex items-center justify-start  '>

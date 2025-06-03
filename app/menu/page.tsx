@@ -2,12 +2,12 @@
 
 import React, {  useEffect, useState } from 'react'
 import { useRouter } from "next/navigation";
+import { BackgroundOverlay } from '../../components/layout';
 import {
   NavigationItem,
   DesktopNavigationItem,
   MediaPlayer,
   BadgeComponent,
-  BackgroundOverlay,
   MobileHeader,
   MobileFooter
 } from '../../components/menu';

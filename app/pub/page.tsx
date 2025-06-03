@@ -7,7 +7,7 @@ function Page() {
   useEffect(() => {
       window.scrollTo(0, 0); // Force scroll to top when the page is mounted
     }, []);
-  
+
   return (
     <div className='relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden animation-jedeviensfou'>
 
@@ -21,8 +21,6 @@ function Page() {
             <div className=' w-[90%] h-auto sm:w-[45%] z-0 '>
                  {/* <span className="absolute text-2xl right-[20vw] top-[11vh] sm:top-[33vh] sm:right-[35vw] lg:top-[28vh] lg:text-3xl  z-20 text-red-600 xl:text-5xl font-bold select-none cursor-pointer">×</span> */}
                 <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422860/pub1_1_zahoho.png" alt="" className='z-30'/>
-               
-                
             </div>
         </div>
 

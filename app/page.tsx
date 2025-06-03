@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react'
 import { useRouter } from "next/navigation";
-import { BackgroundOverlay } from '@/components/menu';
+import { BackgroundOverlay } from '@/components/layout';
 
 function Home() {
   const router = useRouter();

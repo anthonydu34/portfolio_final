@@ -13,7 +13,7 @@ const BackgroundOverlay: React.FC<BackgroundOverlayProps> = ({
 }) => {
   return (
     <div
-      className={`absolute inset-0 ${zIndex} pointer-events-none w-full min-h-screen h-full ${className}`}
+      className={`fixed inset-0 ${zIndex} pointer-events-none w-full min-h-screen h-full ${className}`}
       style={{
         backgroundImage: `url('${backgroundImage}')`,
         backgroundSize: "100% 100%",
