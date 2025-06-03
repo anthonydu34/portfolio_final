@@ -1,6 +1,6 @@
 'use client'
 
-import StarsAnimation from '@/componants/stars_animation'
+import StarsAnimation from '@/components/stars_animation'
 import React, { useEffect, useState } from 'react'
 
 function Page() {

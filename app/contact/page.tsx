@@ -1,5 +1,5 @@
 import React from 'react'
-import StarsAnimation from '@/componants/stars_animation'
+import StarsAnimation from '@/components/stars_animation'
 
 
 function page() {
