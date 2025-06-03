@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react'
 import { useRouter } from "next/navigation";
+import { BackgroundOverlay } from '@/components/menu';
 
 function Home() {
   const router = useRouter();
@@ -17,14 +18,8 @@ function Home() {
 
   return (
     <div className="relative w-full h-screen overflow-hidden bg-black pointer-events-none animation-jedeviensfou">
-      <div
-        className="absolute inset-0 z-50  w-full min-h-screen  h-full  pointer-events-none "
-        style={{
-            backgroundImage: "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422876/tv-frame_ff7ome.png')",
-            backgroundSize: "100% 100%",
-            backgroundRepeat: "no-repeat",
-            backgroundPosition: "center",
-        }}
+      <BackgroundOverlay
+        backgroundImage="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422876/tv-frame_ff7ome.png"
       />
 
     <div className="absolute inset-0 z-20 bg-white/5 w-full min-h-screen oldtv-brightness h-full pointer-events-none"/>
