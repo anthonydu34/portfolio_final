@@ -136,7 +136,7 @@ function Page() {
       {/* section 4_2 */}
       <div className="w-screen h-[40vh] bg-[#2c5a7a]  flex flex-col  justify-center items-start sm:h-[50vh] sm:items-center 2xl:h-[100vh]">
         <img
-          src="fraude3.png"
+          src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748524061/fraude2_jnbsxh.png"
           className=" object-fill w-screen h-auto "
           alt=""
         />
