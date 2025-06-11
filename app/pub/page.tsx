@@ -7,10 +7,10 @@ function Page() {
   }, []);
 
   return (
-    <div className="relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden animation-jedeviensfou">
+    <div className="relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden overflow-x-hidden ">
       {/* section 1 */}
 
-      <div className="w-creen h-[50vh] bg-[#231a1d] flex justify-center pl-[10vw] items-center sm:h-[100vh] ">
+      <div className="w-screen h-[50vh] bg-[#231a1d] flex justify-center pl-[10vw] items-center sm:h-[100vh]  ">
         <div className=" w-[90%] h-auto sm:w-[45%] z-0 ">
           {/* <span className="absolute text-2xl right-[20vw] top-[11vh] sm:top-[33vh] sm:right-[35vw] lg:top-[28vh] lg:text-3xl  z-20 text-red-600 xl:text-5xl font-bold select-none cursor-pointer">×</span> */}
           <img
@@ -134,10 +134,10 @@ function Page() {
       </div>
 
       {/* section 4_2 */}
-      <div className="w-screen h-[40vh] bg-[#2c5a7a]  flex flex-col  justify-center items-start sm:h-[50vh] sm:items-center 2xl:h-[100vh]">
+      <div className="w-screen h-[40vh] bg-[#2c5a7a]  flex flex-col  justify-center items-start sm:h-[50vh] sm:items-center 2xl:h-[109vh]">
         <img
-          src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1749481956/fraude3_xarr8t.png"
-          className=" object-fill w-screen h-auto "
+          src="https://res.cloudinary.com/dls80utio/image/upload/v1749646543/alienfraude_r4tiik.png"
+          className="  scale-x-105 w-[97%] h-auto "
           alt=""
         />
       </div>
