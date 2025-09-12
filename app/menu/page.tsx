@@ -17,15 +17,7 @@ function Page() {
       };
       checkMobile();
       window.addEventListener("resize", checkMobile);
-      
-      // Désactiver le scroll sur la page menu
-      document.body.style.overflow = "hidden";
-      
-      return () => {
-        window.removeEventListener("resize", checkMobile);
-        // Réactiver le scroll quand on quitte la page
-        document.body.style.overflow = "auto";
-      };
+      return () => window.removeEventListener("resize", checkMobile);
     }
   }, []);
 
@@ -62,26 +54,22 @@ function Page() {
           <div className="grid grid-cols-3 gap-1 px-4 mt-12">
             <a href="/creation" className="flex flex-col items-center p-2">
               <div className="w-16 h-16 flex items-center justify-center">
-                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422810/clef2_tb6cou.gif" alt="Création GIF" width={50} height={50} />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422810/clef2_tb6cou.gif" alt="Création GIF" width={50} height={50} />
               </div>
               <span className="text-[#006600] text-xs mt-2">creation</span>
             </a>
 
             <a href="/pub" className="flex flex-col items-center p-2">
               <div className="w-16 h-16 flex items-center justify-center">
-                <img
-                  src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422870/pub_gif41_xkj7z2.gif"
-                  alt="Pub GIF"
-                  width={50}
-                  height={50}
-                />
+              <img
+              src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422870/pub_gif41_xkj7z2.gif" alt="Pub GIF" width={50} height={50} />
               </div>
               <span className="text-black text-xs mt-2">PUB</span>
             </a>
 
             <a href="/moi" className="flex flex-col items-center p-2">
               <div className="w-16 h-16 flex items-center justify-center">
-                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422815/awgeForum_jzk9zu.gif" alt="Moi GIF" width={50} height={50} />
+              <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422815/awgeForum_jzk9zu.gif" alt="Moi GIF" width={50} height={50} />
               </div>
               <span className="text-black text-xs mt-2">MOI</span>
             </a>
@@ -103,10 +91,10 @@ function Page() {
 
             <div
               onClick={() => router.push("/")}
-              className="flex flex-col items-center p-2 cursor-pointer"
+              className="flex flex-col items-center p-2"
             >
               <div className="w-16 h-16 flex items-center justify-center">
-                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422809/block_menu_izbguv.gif" alt="Plus GIF" width={50} height={50} />
+                <img src="/awgeForum.gif" alt="Forum" width={50} height={50} />
               </div>
               <span className="text-[#FF6600] text-xs mt-2">PLUS</span>
             </div>
@@ -114,7 +102,7 @@ function Page() {
 
           {/* Footer */}
           <div className="py-6 text-center text-[10px] text-gray-500">
-            <p>© 2023 - 2025 AWGE</p>
+            <p>© 2023-2025 AWGE</p>
             <div className="mt-1 space-x-4">
               Terms and Conditions Privacy Policy
             </div>
@@ -125,9 +113,9 @@ function Page() {
   }
 
   return (
-    <div className="fixed inset-0 overflow-hidden h-screen w-screen">
+    <div className="">
       <div
-        className="absolute inset-0 z-10 pointer-events-none w-full h-full"
+        className="absolute inset-0 z-10 pointer-events-none w-full min-h-screen   h-full   "
         style={{
           backgroundImage:
             "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422876/tv-frame_ff7ome.png')",
@@ -136,9 +124,9 @@ function Page() {
           backgroundPosition: "center",
         }}
       />
-      <div className="relative z-0 flex items-center justify-center w-full h-full animation-jedeviensfou">
+      <div className="relative z-0 flex items-center justify-center w-screen h-screen animation-jedeviensfou">
         <video
-          className="menu-video"
+          className="absolute z-0 w-full h-full object-cover"
           src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/fond_menu_gst9eb.mp4"
           autoPlay
           loop
@@ -146,15 +134,18 @@ function Page() {
           playsInline
         />
 
-        <div className="relative h-full w-full z-50 flex items-center justify-center">
+        <div className="relative h-full w-full z-50 flex items-center justify-center ">
           <div
-            className="w-full h-full flex justify-center items-center menu-background"
+            className="w-full h-full flex justify-center items-center"
             style={{
               backgroundImage:
                 "url('https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422854/menu-background_uls6ms.jpg')",
+              backgroundSize: "60% 60%",
+              backgroundRepeat: "no-repeat",
+              backgroundPosition: "center",
             }}
           >
-            <div className="w-[90%] sm:w-[70%] md:w-[56%] h-[55%] left-0 grid grid-cols-1 grid-rows-5 md:grid-cols-3 md:grid-rows-2 gap-2 md:gap-4 mt-20 md:mt-24">
+            <div className="w-[56%] h-[55%] left-0 grid grid-cols-1 grid-rows-5 md:grid-cols-3 md:grid-rows-2 gap-4 mt-10">
               <div className="w-full h-full flex justify-start items-end">
                 <div
                   className="flex justify-start hover:scale-110 items-center cursor-pointer md:items-end md:w-72  md:h-72"
@@ -163,14 +154,14 @@ function Page() {
                     window.scrollTo(0, 0); // Force scroll to top
                   }}
                 >
-                  <div className="w-full h-full flex justify-end items-center flex-col gap-0">
+                  <div className="w-full h-full flex justify-end items-center flex-col ">
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-10 md:h-10 scale-150 md:scale-200"
+                      className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200 "
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422810/clef2_tb6cou.gif"
                       alt="Création GIF"
                     />
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-36 md:h-28 -mt-2 md:-mt-1"
+                      className="w-20 h-20 md:w-36 md:h-28"
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422816/creation2_khuvad.png"
                       alt=""
                     />
@@ -185,14 +176,14 @@ function Page() {
                     window.scrollTo(0, 0); // Force scroll to top
                   }}
                 >
-                  <div className="w-full h-full flex justify-end items-center flex-col gap-0">
+                  <div className="w-full h-full flex justify-end items-center flex-col ">
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-10 md:h-10 scale-150 md:scale-200 rotate-[180deg]"
+                      className="w-20 md:w-10 md:h-10 mb-1 scale-200 rotate-[180deg]"
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422870/pub_gif41_xkj7z2.gif"
                       alt="Pub GIF"
                     />
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-36 md:h-28 -mt-2 md:-mt-1"
+                      className="w-20 h-20 md:w-36 md:h-28 "
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422861/PUB2_y3rft0.png"
                       alt=""
                     />
@@ -230,14 +221,14 @@ function Page() {
                   className="flex  justify-center hover:scale-110 items-center cursor-pointer md:justify-start md:items-end md:w-72  md:h-72"
                   onClick={() => router.push("/moi")}
                 >
-                  <div className="w-full h-full flex justify-end items-center flex-col gap-0">
+                  <div className="w-full h-full flex justify-end items-center flex-col ">
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-10 md:h-10 scale-150 md:scale-200"
+                      className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200"
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422815/awgeForum_jzk9zu.gif"
                       alt="Moi GIF"
                     />
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-36 md:h-28 -mt-2 md:-mt-1"
+                      className="w-20 h-20 md:w-36 md:h-28 "
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422854/MOI2_iwtmxm.png"
                       alt=""
                     />
@@ -249,14 +240,14 @@ function Page() {
                   className="flex  justify-center hover:scale-110 items-center cursor-pointer md:justify-start md:items-end md:w-72  md:h-72 md:flex-col"
                   onClick={() => router.push("/contact")}
                 >
-                  <div className="w-full h-full flex justify-end items-center flex-col gap-0">
+                  <div className="w-full h-full flex justify-end items-center flex-col ">
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-10 md:h-10 scale-150 md:scale-200"
+                      className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200"
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422811/contact_logo_lkfqpl.gif"
                       alt="Contact GIF"
                     />
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-36 md:h-28 -mt-2 md:-mt-1"
+                      className="w-full h-full md:w-36 md:h-28"
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422810/CONTACT2_lfehec.png"
                       alt="Contact"
                     />
@@ -268,14 +259,14 @@ function Page() {
                   className="flex justify-center md:justify-start  hover:scale-110 items-center cursor-pointer md:items-end md:w-72  md:h-72 "
                   onClick={() => router.push("/")}
                 >
-                  <div className="w-full h-full flex justify-end items-center flex-col gap-0">
+                  <div className="w-full h-full flex justify-end items-center flex-col ">
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-10 md:h-10 scale-150 md:scale-200"
+                      className="w-20 h-20 md:w-10 md:h-10 mb-1 scale-200"
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422809/block_menu_izbguv.gif"
                       alt="Plus GIF"
                     />
                     <img
-                      className="w-16 h-16 sm:w-20 sm:h-20 md:w-36 md:h-28 -mt-2 md:-mt-1"
+                      className="w-full h-full md:w-36 md:h-28 hover:scale-110 "
                       src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422860/PLUS2_u5y1xy.png"
                       alt=""
                     />
