@@ -8,7 +8,7 @@ function Page() {
   }, []);
 
   return (
-    <div className="relative z-0 w-full min-h-screen bg-[#00d47c] animation-jedeviensfou overflow-x-hidden">
+    <div className="relative z-0 w-full min-h-screen bg-[#00d47c] animation-jedeviensfou overflow-hidden">
       <MenuButton />
       {/* section 1 */}
 
@@ -243,9 +243,9 @@ function Page() {
           </div>
         </div>
         <div className="w-screen h-[35vh] sm:h-[90vh]  flex justify-center items-center">
-          <div className="w-[80%] h-full flex justify-center items-center">
+          <div className="w-[80%] h-full flex justify-center items-center overflow-hidden">
             <video
-              className="z-30 w-full h-[60%] sm:h-[60%] xl:h-[80%] object-cover"
+              className="z-30 w-full h-[60%] sm:h-[60%] xl:h-[80%] object-contain"
               src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/section6_r1ryht.mp4"
               controls
               muted
@@ -257,7 +257,7 @@ function Page() {
         {/* section 7 */}
         <div className=" bg-[#374681]">
           <div className="w-screen h-[40vh] sm:h-[70vh] 2xl:h-[100vh] flex justify-center items-center">
-            <div className="w-[80%] h-full flex justify-center items-center">
+            <div className="w-[80%] h-full flex justify-center items-center overflow-hidden">
               {/* card */}
               <div className="absolute w-[35vw] h-[6vh] flex translate-y-[12vh] translate-x-[30vw]   bg-[#fbf7ed] z-40 flex-col sm:w-[25vw] sm:h-[10vh] sm:translate-y-[20vh] sm:translate-x-[35vw] 2xl:translate-y-[40vh]">
                 <div className="w-[100%] pl-1 pb-1 h-4 bg-[#261c9b] flex  shadow-2xs  justify-between sm:items-center sm:h-8 ">
@@ -275,7 +275,7 @@ function Page() {
                 </div>
               </div>
               <video
-                className="z-30 w-full h-[60%] 2xl:h-[80%] object-cover"
+                className="z-30 w-full h-[60%] 2xl:h-[80%] object-contain"
                 src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/partie7_ayib4d.mp4"
                 controls
                 muted
