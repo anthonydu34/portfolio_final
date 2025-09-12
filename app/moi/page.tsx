@@ -1,6 +1,7 @@
 "use client";
 
 import StarsAnimation from "@/componants/stars_animation";
+import MenuButton from "@/componants/menu_button";
 import React, { useEffect, useState } from "react";
 
 function Page() {
@@ -19,6 +20,7 @@ function Page() {
 
   return (
     <div className="w-screen h-screen ">
+      <MenuButton />
       <div
         className="fixed inset-0 z-50  w-full  opacity-0 md:opacity-100 h-[screen]  pointer-events-none "
         style={{

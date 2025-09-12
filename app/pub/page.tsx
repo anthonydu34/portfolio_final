@@ -1,5 +1,6 @@
 "use client";
 import React, { useEffect } from "react";
+import MenuButton from "@/componants/menu_button";
 
 function Page() {
   useEffect(() => {
@@ -7,11 +8,12 @@ function Page() {
   }, []);
 
   return (
-    <div className="relative z-0 w-screen h-[full] bg-[#00d47c] animation-jedeviensfou overflow-hidden overflow-x-hidden ">
+    <div className="relative z-0 w-full min-h-screen bg-[#00d47c] animation-jedeviensfou overflow-x-hidden">
+      <MenuButton />
       {/* section 1 */}
 
-      <div className="w-screen h-[50vh] bg-[#231a1d] flex justify-center pl-[10vw] items-center sm:h-[100vh]  ">
-        <div className=" w-[90%] h-auto sm:w-[45%] z-0 ">
+      <div className="w-full h-[50vh] bg-[#231a1d] flex justify-center px-4 sm:pl-[10vw] items-center sm:h-[100vh]">
+        <div className="w-[90%] h-auto sm:w-[45%] z-0">
           {/* <span className="absolute text-2xl right-[20vw] top-[11vh] sm:top-[33vh] sm:right-[35vw] lg:top-[28vh] lg:text-3xl  z-20 text-red-600 xl:text-5xl font-bold select-none cursor-pointer">×</span> */}
           <img
             src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422860/pub1_1_zahoho.png"

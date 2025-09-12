@@ -31,8 +31,8 @@ function Home() {
 
 <div className='relative h-full w-full  flex items-center justify-center flex-col  '>
         <div className='w-full h-[30%] flex justify-center items-end'>
-            <div className='md:w-full md:h-[70%] w-full h-[50%] flex justify-center  z-10'>
-                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422853/logo_dgl2gf.png" alt="" />
+            <div className='w-full h-[50%] md:h-[70%] flex justify-center z-10'>
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422853/logo_dgl2gf.png" alt="" className="w-auto h-full object-contain" />
             </div>
         </div>
     <div className=' w-full h-[40%] flex justify-center items-center flex-col pointer-events-none'>
@@ -42,15 +42,13 @@ function Home() {
             onClick={handleBouleClick}
             style={{ cursor: isAnimating ? "default" : "pointer" }}
           >
-            <div className={`md:w-[12%] md:h-[65%] w-32 h-32 bg-white rounded-full z-10 ${isAnimating ? "animate-boule" : ""}`}></div>
+            <div className={`w-32 h-32 md:w-[12%] md:h-[65%] bg-white rounded-full z-10 ${isAnimating ? "animate-boule" : ""}`}></div>
           </div>
-          <div className='w-full h-8 flex justify-center gap-0 items-start '>
-            <div className='w-72 h-8 flex justify-center items-center'>
-                  <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422835/fleche_sbfrfk.png" alt="" className='w-6 h-6 pr-3' />
-
-                    <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422875/start_gharl2.png" alt="" className='w-28 h-5' />
-                    
-                    </div>
+          <div className='w-full h-8 flex justify-center gap-0 items-start'>
+            <div className='w-72 h-8 flex justify-center items-center max-w-full'>
+                  <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422835/fleche_sbfrfk.png" alt="" className='w-6 h-6 pr-3 flex-shrink-0' />
+                  <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422875/start_gharl2.png" alt="" className='w-28 h-5 flex-shrink-0' />
+            </div>
           </div>
         </div>
         <br />

@@ -1,5 +1,6 @@
 "use client";
 import React, { useEffect } from "react";
+import MenuButton from "@/componants/menu_button";
 
 function Page() {
   useEffect(() => {
@@ -7,12 +8,13 @@ function Page() {
   }, []);
 
   return (
-    <div className="relative z-0 w-screen h-[800vh] overflow-x-hidden animation-jedeviensfou ">
+    <div className="relative z-0 w-full min-h-screen overflow-x-hidden animation-jedeviensfou">
+      <MenuButton />
       {/* section 5 (page2)*/}
 
-      <div className="w-screen h-[full] bg-[#002bff]  overflow-hidden sm:overflow-visible sm:h-[full] ">
-        <div className="w-[100vw] h-[full]  flex justify-center flex-col relative sm:h-[full]">
-          <div className="w-[screen] h-[100vh] bg-[#002bff] flex justify-center items-center">
+      <div className="w-full min-h-screen bg-[#002bff] overflow-hidden sm:overflow-visible">
+        <div className="w-full flex justify-center flex-col relative">
+          <div className="w-full h-screen bg-[#002bff] flex justify-center items-center">
             <img
               src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748526194/creation8_1_rlctjs.png"
               alt=""
