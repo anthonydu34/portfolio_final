@@ -16,7 +16,7 @@ function Home() {
   };
 
   return (
-    <div className="relative w-full h-screen overflow-hidden bg-black pointer-events-none animation-jedeviensfou">
+    <div className="relative w-full h-screen overflow-hidden bg-black pointer-events-none">
             <div
     className="absolute inset-0 z-50  w-full min-h-screen  h-full  pointer-events-none "
     style={{
