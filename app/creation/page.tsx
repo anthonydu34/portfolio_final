@@ -82,7 +82,7 @@ function Page() {
 
       <div className="w-screen h-[55vh] sm:h-[100vh]  ">
         <video
-          src="https://res.cloudinary.com/dls80utio/video/upload/q_auto,f_auto/f_auto,q_auto/creation8_5_pituau.mp4"
+          src="/vinyle.mp4"
           className="w-full h-full object-cover"
           autoPlay
           loop
@@ -101,13 +101,6 @@ function Page() {
               Declinaison avec un vinyle.
             </h1>
           </div>
-        </div>
-        <div className="absolute translate-x-[2vw] -translate-y-[43vh] sm:translate-x-[16vw] sm:-translate-y-[80vh] xl:translate-x-[23vh] 2xl:translate-x-[28vw] 2xl:-translate-y-[83vh] z-40">
-          <img
-            src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422832/creation8_6_jtfl6q.png"
-            alt=""
-            className="w-[66vw] h-auto sm:h-[55vh] sm:w-auto 2xl:h-[63vh] 2xl:w-auto"
-          />
         </div>
       </div>
       {/* section 6 */}
