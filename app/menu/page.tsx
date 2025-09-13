@@ -94,7 +94,7 @@ function Page() {
               className="flex flex-col items-center p-2"
             >
               <div className="w-16 h-16 flex items-center justify-center">
-                <img src="/awgeForum.gif" alt="Forum" width={50} height={50} />
+                <img src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422809/block_menu_izbguv.gif" alt="Forum" width={50} height={50} />
               </div>
               <span className="text-[#FF6600] text-xs mt-2">PLUS</span>
             </div>
