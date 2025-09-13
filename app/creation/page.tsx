@@ -517,59 +517,53 @@ function Page() {
         </div>
 
         {/* section finale     */}
-        <div className="w-screen h-[150vh] bg-black flex justify-center items-center flex-col sm:flex-row sm:h-[100vh] ">
-          <div className=" h-[60vh] w-screen  flex  justify-center  flex-col sm:h-[100vh]  ">
-            <div className="w-100% h-[40%] flex justify-center items-center sm:h-[20%] sm-items-end xl:h-[30%]  ">
-              {/* card */}
-              <div className="w-[40vw] h-[40%] flex   bg-white z-50  flex-col sm:w-[25vw] sm:h-[9vh] ">
-                <div className="w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#8705a8] flex  justify-between ">
-                  <h1 className="text-base pt-1  font-[Impact] text-white">
-                    {" "}
-                    ANIMATIONS{" "}
-                  </h1>
-                  <h1 className="text-xs pt-1 font-[Impact] text-white">X</h1>
-                </div>
-                <div className="w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pt-3 sm:pl-4 sm:flex-col ">
-                  <h1 className="text-xs  font-[Impact]  text-black  sm:text-base ">
-                    LABEL MAL LUNÉ{" "}
-                  </h1>
-                </div>
+        <div className="w-screen h-[150vh] bg-black relative flex justify-center items-center flex-col sm:flex-row sm:h-[100vh] ">
+          {/* card ANIMATIONS - positionnée absolument par-dessus */}
+          <div className="absolute top-[10%] left-1/2 transform -translate-x-1/2 z-50 sm:top-[5%] sm:left-[20%] sm:transform-none">
+            <div className="w-[40vw] h-[12vh] flex bg-white flex-col sm:w-[25vw] sm:h-[9vh] ">
+              <div className="w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#8705a8] flex justify-between ">
+                <h1 className="text-base pt-1 font-[Impact] text-white">
+                  ANIMATIONS{" "}
+                </h1>
+                <h1 className="text-xs pt-1 font-[Impact] text-white">X</h1>
+              </div>
+              <div className="w-[100%] h-[75%] flex justify-center items-center sm:justify-start sm:pt-3 sm:pl-4 sm:flex-col ">
+                <h1 className="text-xs font-[Impact] text-black sm:text-base ">
+                  LABEL MAL LUNÉ{" "}
+                </h1>
               </div>
             </div>
-            <div className=" w-[100%] h-[80%] flex justify-center items-center sm:justify-center flex-col sm:h-[100vh] xl:h-[70%] xl:pt-[2vh]  ">
-              <video
-                src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin_cs5oo9.mp4"
-                loop
-                autoPlay
-                muted
-                playsInline
-                className="h-[80%] w-auto sm:h-[60%] xl:h-[75%]"
-              ></video>
-            </div>
           </div>
-          <div className="w-screen h-[60vh]  sm:h-[100vh] ">
-            <div className="w-[100%] h-[100%] flex justify-center items-center">
-              <video
-                src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin2_p0qhjd.mp4"
-                className="w-auto h-[70%]"
-                autoPlay
-                loop
-                muted
-                playsInline
-              />
-            </div>
+
+          <div className=" h-[60vh] w-screen flex justify-center items-center sm:h-[100vh] sm:flex-1 ">
+            <video
+              src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin_cs5oo9.mp4"
+              loop
+              autoPlay
+              muted
+              playsInline
+              className="h-[80%] w-auto sm:h-[80%]"
+            ></video>
           </div>
-          <div className="w-screen h-[30vh]  sm:h-[100vh] ">
-            <div className="w-[100%] h-[100%] flex justify-center items-center">
-              <video
-                src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin_cs5oo9.mp4"
-                className="w-auto h-[95%] sm:h-[50%] sm:mt-[16vh] "
-                autoPlay
-                loop
-                muted
-                playsInline
-              />
-            </div>
+          <div className="w-screen h-[60vh] flex justify-center items-center sm:h-[100vh] sm:flex-1 ">
+            <video
+              src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin2_p0qhjd.mp4"
+              className="w-auto h-[70%] sm:h-[80%]"
+              autoPlay
+              loop
+              muted
+              playsInline
+            />
+          </div>
+          <div className="w-screen h-[30vh] flex justify-center items-center sm:h-[100vh] sm:flex-1 ">
+            <video
+              src="https://res.cloudinary.com/dls80utio/video/upload/f_auto,q_auto/creationfin_cs5oo9.mp4"
+              className="w-auto h-[95%] sm:h-[80%]"
+              autoPlay
+              loop
+              muted
+              playsInline
+            />
           </div>
         </div>
       </div>
