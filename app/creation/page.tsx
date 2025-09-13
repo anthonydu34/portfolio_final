@@ -313,140 +313,16 @@ function Page() {
         </div>
 
         {/* section 2_1 */}
-        <div className="w-screen h-[60vh]  flex justify-end z-10  items-center sm:h-[100vh] sm:justify-center  ">
-          <div className="w-[60%] h-[50%] bg-[#f764df] mr-7 sm:mr-0 sm:w-[30%] sm:h-auto sm:flex sm:justify-center sm:items-center">
-            <img src="creation4_2.png" alt="" />
-          </div>
-
-          {/* card */}
-          <div className="absolute w-[40vw] h-[9vh] flex mb-72 bg-white z-50 left-10 flex-col sm:w-[20vw] sm:h-[10vh]  sm:left-2/8 sm:-translate-y-[5vh] xl:-translate-y-[10vh] 2xl:-translate-y-[15vh] ">
-            <div className="w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between ">
-              <h1 className="text-base pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white">
-                COVER{" "}
-              </h1>
-              <h1 className="text-xs pt-1 font-[Impact] sm:pt-0 sm:text-base text-white">
-                X
-              </h1>
-            </div>
-            <div className="w-[100%] h-[75%] flex justify-center items-center  sm:justify-start sm:pl-4">
-              <h1 className="text-xs font-[Impact] text-black  sm:text-base xl:text-2xl ">
-                ANTA -digital diva diary
-              </h1>
-            </div>
-          </div>
-        </div>
-
-        {/* section2_2 */}
-        <div className="w-screen h-[100vh]  sm:flex sm:flex-row">
-          <div className="w-[100%] h-[50%]  sm:h-[100vh]  sm:w-[50%]">
-            <div className="w-[100%] h-[100%] flex justify-center items-center flex-col">
-              <img
-                src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422872/section2_1_p3mmlw.png"
-                alt=""
-                className="w-[60%] h-auto sm:w-[60%]"
-              />
-              {/* card */}
-              <div className="absolute w-[40vw] h-[9vh] flex mb-25 sm:mb-72 bg-white z-50 left-10 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh] sm:translate-x-[2vw] sm:-translate-y-[6vh] xl:translate-x-[2vw] -translate-y-[10vh] xl:w-[15vw] 2xl:-translate-y-[20vh] 2xl:h-[15vh]">
-                <div className="w-[100%] pl-4 pr-4 pb-4 h-7  flex bg-[#f764df]  justify-between ">
-                  <h1 className="text-base pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white">
-                    COVER{" "}
-                  </h1>
-                  <h1 className="text-xs pt-1 sm:pt-0 font-[Impact] sm:text-xl text-white">
-                    X
-                  </h1>
-                </div>
-                <div className="w-[100%] xl:pt-1 h-[75%] flex justify-center items-start sm:justify-start sm:pl-4 flex-col 2xl:justify-center 2xl:pt-1">
-                  <h1 className="text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base">
-                    COVER{" "}
-                  </h1>
-                  <h1 className="text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base ">
-                    KILLEMV - DOWN{" "}
-                  </h1>
-                </div>
-              </div>
-            </div>
-            <div className="absolute w-[40%] h-26 z-50   mb-56 translate-x-52 -translate-y-46 pb-60 sm:w-[20%] sm:translate-x-[25vw] xl:w-[25%] sm:-translate-y-105 xl:translate-x-[25vw] xl:-translate-y-[45vh]">
-              <img
-                src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422822/creation5_2_tukptm.png"
-                alt=""
-              />
-            </div>
-          </div>
-
-          <div className="w-[100%] h-[50%]  sm:w-[50%] sm:h-[100vh]  ">
-            <div className="w-[100%] h-[100%] flex justify-center items-center ">
-              <img
-                src="section3_1.png"
-                alt=""
-                className="w-[60%] h-auto sm:w-[60%]"
-              />
-              <div className="absolute -translate-x-[18vw] translate-y-[10vh] sm:-translate-x-[10vw]  sm:translate-y-[14vh] xl:-translate-x-[8vw]  xl:translate-y-[22vh] 2xl:-translate-x-[8vw]  2xl:translate-y-[30vh]">
-                <img
-                  src="section3_2.png"
-                  alt=""
-                  className=" h-56 rotate-30 sm:h-66 xl:h-110 2xl:h-160"
-                />
-              </div>
-              {/* card */}
-              <div className="absolute w-[40vw] h-[9vh] flex mb-20 sm:mb-72 bg-white z-50 left-55 flex-col sm:w-[25vw] sm:h-[12vh] xl:h-[8vh]  sm:translate-x-[50vw] sm:-translate-y-[6vh] xl:translate-x-[65vw] -translate-y-[10vh] xl:w-[15vw] 2xl:translate-x-[70vw] 2xl:-translate-y-[20vh] 2xl:h-[15vh]">
-                <div className="w-[100%] pl-4 pr-4 pb-4 h-7 bg-[#f764df] flex  justify-between ">
-                  <h1 className="text-base pt-1  font-[Impact] sm:text-xl sm:pt-0 text-white">
-                    COVER{" "}
-                  </h1>
-                  <h1 className="text-xs pt-1 font-[Impact] sm:text-xl sm:pt-0 text-white">
-                    X
-                  </h1>
-                </div>
-                <div className="w-[100%] h-[75%] flex justify-start items-start sm:justify-start 2xl:justify-center sm:pl-4 sm:flex-col ">
-                  <h1 className="text-xs  font-[Impact] text-black  sm:text-xl underline 2xl:text-base">
-                    COVER{" "}
-                  </h1>
-                  <h1 className="text-xs  font-[Impact] underline text-black  sm:text-xl 2xl:text-base ">
-                    CARLA GENUS - snt lrnt{" "}
-                  </h1>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* section 3 */}
-
-        <div className="w-[100vw] h-[70vh]  flex justify-center sm:justify-center items-center sm:h-[65vh]">
-          <div className="w-[90%] h-[90%] flex justify-center items-center">
-            <img
-              src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422868/pubordi_mggsqx.png"
-              alt=""
-              className="w-[90%] h-auto sm:w-[50%] "
-            />
-          </div>
-        </div>
-        <div className="w-screen h-[10vh] sm:h-[10vh] bg-[#500264]"></div>
-
-        {/* section 4 */}
-
-        <div className="w-screen h-[50vh] sm:h-[160vh] bg-white flex justify-center flex-col">
-          <div className=" w-[80%] sm:w-screen sm:h-[80vh]  flex justify-center">
-            <img
-              src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422825/creation7_4_gchykk.png"
-              alt=""
-            />
-          </div>
-          <div className=" w-[80%] sm:w-screen sm:h-[40vh] flex justify-center">
-            <img
-              src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422825/creation7_5_cl0pih.png"
-              alt=""
-            />
-          </div>
-          <div className="  w-[80%] sm:w-screen sm:h-[40vh]  flex justify-center">
-            <img
-              src="https://res.cloudinary.com/dls80utio/image/upload/q_auto,f_auto/v1748422826/creation7_6_fqnznc.png"
-              alt=""
-              className="mr-8"
-            />
-          </div>
-        </div>
-
+         
+         {/* cover_violet.jpg section */}
+         <div className="w-full">
+           <img
+             src="/cover_violet.jpg"
+             alt=""
+             className="w-full h-auto object-cover"
+           />
+         </div>
+         
         {/* section 10 */}
 
         <div className="w-screen h-[100vh] bg-[#b81f0d] sm:flex sm:flex-row sm:justify-end">
