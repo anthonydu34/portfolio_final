@@ -1,5 +1,5 @@
 "use client";
-//inchala ça marche
+//inchala ça marchee
 import StarsAnimation from "@/componants/stars_animation";
 import MenuButton from "@/componants/menu_button";
 import React, { useEffect, useState } from "react";
